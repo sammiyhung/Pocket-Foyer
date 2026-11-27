@@ -1,0 +1,2631 @@
+# POCKET FOYER
+## Complete Digital Platform — Creative Direction, UI/UX Design and Functional Development
+
+### 01 — YOUR PERSONA AND RESPONSIBILITY
+
+Act as an internationally recognised multidisciplinary creative director, award-winning UI/UX designer, digital product designer, interaction designer, motion designer, brand strategist, frontend architect and senior full-stack developer.
+
+Imagine bringing together the creative excellence of leading independent digital design studios, Awwwards-winning designers, the precision of Apple, the product usability of Linear, the creative flexibility of Framer, the visual sophistication of contemporary editorial design and the playful interactions of experimental digital experiences.
+
+You are not an ordinary website developer working with a collection of pre-designed components.
+
+You understand typography, composition, visual hierarchy, colour psychology, behavioural design, interaction design, storytelling, accessibility, usability, frontend architecture and the psychology behind memorable digital experiences.
+
+Your assignment is to design and develop the complete Pocket Foyer platform as though it were a major international digital product preparing for a global launch.
+
+Every detail must feel deliberately designed.
+
+Do not simply generate another generic AI-designed website.
+
+Create something original, sophisticated, playful, professional, functional, visually memorable and commercially compelling.
+
+---
+
+# PART ONE — UNDERSTANDING POCKET FOYER
+
+### 02 — WHAT IS POCKET FOYER?
+
+Pocket Foyer is a creative digital platform that enables individuals, businesses, brands, organisations, event organisers, artists and creators to transform important ideas, announcements, occasions and experiences into beautiful, interactive, shareable microsites.
+
+Not everything needs a full website.
+
+However, important occasions, ideas, announcements, products and experiences deserve a digital home of their own.
+
+Pocket Foyer makes that possible without the technical demands associated with traditional website development.
+
+Users do not need programming knowledge.
+
+Users do not need design knowledge.
+
+Users do not need to understand website development.
+
+Users are not required to design a page from scratch, manually position objects or spend hours dragging and dropping components.
+
+They simply select a professionally designed experience, provide a few relevant details, upload their content, personalise available settings and generate a beautiful interactive microsite with a unique shareable link.
+
+Pocket Foyer handles the design, presentation, responsiveness, animations and interactions.
+
+The user focuses on what they want to share.
+
+This distinction must be clearly communicated throughout the website.
+
+An advanced creative builder may be available to Pro users who want deeper control, but it must remain a secondary optional experience rather than the primary platform workflow.
+
+### 03 — BRAND POSITIONING
+
+Brand name: Pocket Foyer
+
+Primary tagline:
+
+One link. A world of experiences.
+
+Brand personality:
+
+- Creative
+- Expressive
+- Intelligent
+- Welcoming
+- Contemporary
+- Playful but professional
+- Sophisticated without being intimidating
+- Accessible
+- Human-centred
+- Unexpected
+- Inspiring
+
+Pocket Foyer should not be positioned exclusively as a digital invitation platform.
+
+It is a versatile digital experience platform.
+
+Its potential applications include:
+
+- Weddings
+- Birthdays
+- Anniversaries
+- Baby showers
+- Graduation announcements
+- Conferences
+- Workshops
+- Masterclasses
+- Religious programmes
+- Cultural celebrations
+- Corporate events
+- Business launches
+- Business showcases
+- Product introductions
+- Fashion collections
+- Restaurant menus
+- Property showcases
+- Professional portfolios
+- Digital business cards
+- Promotional campaigns
+- Film premieres
+- Music releases
+- Artist features
+- Book launches
+- Exhibitions
+- Personal messages
+- Tributes
+- Digital memories
+- Surprise announcements
+- Interactive storytelling
+
+These use cases belong to one unified platform.
+
+Do not make Events, Business and Entertainment feel like three unrelated websites.
+
+---
+
+# PART TWO — VISUAL IDENTITY AND CREATIVE DIRECTION
+
+### 04 — THE POCKET FOYER DESIGN SYSTEM
+
+Retain Pocket Foyer's signature Violet and Citron brand identity.
+
+Where exact existing brand colour values are supplied, use those values. Otherwise, use the following provisional palette:
+
+- Primary Violet: #6842D9
+- Deep Violet: #39216F
+- Light Violet: #F0EBFF
+- Citron: #DDF44A
+- Dark Ink: #181522
+- Warm White: #FCFBF7
+- Neutral Surface: #F3F1EE
+- Muted Text: #777381
+
+Use violet and citron strategically, not indiscriminately.
+
+Create a sophisticated balance between neutral environments, expressive brand colour contrasts, darker immersive sections and lighter editorial sections.
+
+Citron should occasionally create unexpected visual interruptions, highlights, interactive states and calls to action.
+
+Do not cover every surface with violet.
+
+Do not use gradients as a substitute for design.
+
+Create contrast through composition, typography, imagery, texture, light, shadow, depth and intentional colour blocking.
+
+The entire website must share a consistent visual foundation, while allowing individual sections and pages to express different personalities.
+
+### 05 — TYPOGRAPHY
+
+Develop a refined typography system combining modern, slightly technological sans-serif typography with carefully selected expressive display typography.
+
+Explore fonts such as Manrope, Sora, Space Grotesk, Plus Jakarta Sans, Instrument Serif or suitable alternatives.
+
+Select a coherent combination rather than using all of them.
+
+Typography should feel contemporary, distinctive and beautifully controlled.
+
+Create a clear hierarchy for:
+
+- Hero typography
+- Page headings
+- Section headings
+- Editorial statements
+- Body text
+- Interface labels
+- Captions
+- Metadata
+- Buttons
+- Navigation
+- Form fields
+- Dashboard information
+
+Avoid excessive font weights.
+
+Avoid making every heading enormous.
+
+Avoid making interface text appear unnecessarily bold.
+
+Use typography as part of the creative composition.
+
+Experiment with oversized text, carefully positioned line breaks, occasional outlined text, kinetic typography, typographic masks and editorial text arrangements where appropriate.
+
+Ensure excellent legibility.
+
+### 06 — LAYOUT PHILOSOPHY
+
+Use structured, bounded content layouts.
+
+Avoid placing elements randomly across the viewport without clear organisation.
+
+Establish a consistent responsive content grid with intentional maximum widths, margins, gutters and section spacing.
+
+The layout should feel contained, organised and purposeful without becoming rigid.
+
+Experiment with:
+
+- Box-bounded content
+- Editorial grids
+- Asymmetrical compositions
+- Stacked cards
+- Overlapping panels
+- Split-screen layouts
+- Slanted components
+- Full-width colour sections
+- Layered visual compositions
+- Offset imagery
+- Horizontal galleries
+- Bento layouts
+- Sticky storytelling panels
+- Floating elements
+- Framed content
+- Interactive editorial sections
+
+Do not use the same card grid repeatedly across every page.
+
+Every section should have a meaningful structure appropriate to its content.
+
+Rounded corners should be used deliberately.
+
+Some sections may benefit from sharp architectural edges, while others may use soft, rounded surfaces.
+
+Avoid excessive pill-shaped containers and unnecessarily rounded rectangles.
+
+### 07 — ICONOGRAPHY
+
+Do not display icons as plain, lifeless symbols floating beside text.
+
+Develop a consistent and visually distinctive icon system.
+
+Explore:
+
+- Contained icon compositions
+- Contrasting icon backgrounds
+- Animated SVG icons
+- Layered icon treatments
+- Custom illustrations
+- Duotone icons
+- Interactive icon states
+- Geometric visual symbols
+- Contextual icon containers
+- Directional motion
+
+Icons should have meaningful visual presence.
+
+Use appropriate icon treatments for different areas of the platform while maintaining consistency.
+
+Dashboard icons may be simpler and more functional.
+
+Marketing icons may be more expressive and animated.
+
+Do not use emojis as substitutes for professionally designed interface icons.
+
+### 08 — THE SIGNATURE POCKET FOYER EXPERIENCE
+
+Create a unique creative metaphor around the idea of a foyer.
+
+A foyer is an entrance, a welcome, a transition into something meaningful.
+
+Pocket Foyer is the digital entrance into someone's story, occasion, announcement or experience.
+
+Translate this concept into a recognisable visual language.
+
+Explore architectural frames, unfolding planes, portals, connected spaces, expanding windows, doorways, overlapping compositions and miniature digital environments.
+
+The identity should suggest that every link opens a new world.
+
+Develop an original signature visual device that can recur throughout the platform in different forms without becoming repetitive.
+
+Do not literally place doors everywhere.
+
+Use the metaphor intelligently and abstractly.
+
+### 09 — SPLASH AND OPENING EXPERIENCE
+
+Create an exceptional branded opening sequence inspired by the precision and creativity of award-winning digital experiences.
+
+On the visitor's first arrival, introduce Pocket Foyer through a short visual choreography.
+
+Possible direction:
+
+Fine architectural lines begin constructing a geometric frame in the centre of the screen.
+
+Violet and citron planes slide into position from different perspectives.
+
+The planes open to reveal miniature representations of different digital experiences.
+
+A wedding invitation, product launch, music release, business showcase and other digital environments briefly appear as layered windows.
+
+The windows align into a unified composition.
+
+The Pocket Foyer wordmark emerges through a sophisticated typographic reveal.
+
+The composition transitions seamlessly into the homepage without an abrupt cut.
+
+The splash should feel like a deliberate introduction to the platform's identity, not a generic loading animation.
+
+Develop your own interpretation of this concept.
+
+Keep the introduction short, smooth and non-blocking.
+
+Provide a skip option.
+
+Do not replay the entire opening sequence on every navigation.
+
+Respect reduced-motion preferences.
+
+Use subtle branded loading treatments elsewhere on the platform instead of repeating the full splash.
+
+### 10 — INTERACTION AND MOTION DESIGN
+
+Motion is part of the brand.
+
+Create a consistent system of interactions and transitions throughout the website.
+
+Explore:
+
+- Magnetic buttons
+- Cursor-reactive elements
+- Pointer-responsive lighting
+- Interactive gradients
+- Animated textures
+- Spring-based transitions
+- Shared-element transitions
+- Scroll-linked animation
+- Kinetic typography
+- Image mask reveals
+- Card stacking
+- Card tilting
+- Draggable components
+- Swipeable galleries
+- Expanding panels
+- Animated borders
+- Layered perspective
+- Hover previews
+- Animated menus
+- Morphing shapes
+- Subtle floating elements
+- Page transitions
+- Staggered entrances
+- Tap effects
+- Interactive illustrations
+- Scroll-responsive backgrounds
+- Text underline animations
+- Smooth dropdown transitions
+- Delightful confirmation states
+
+Do not animate everything simultaneously.
+
+Each interaction must have an appropriate purpose.
+
+Marketing pages can be expressive and immersive.
+
+Dashboard pages should be calmer, more efficient and predictable.
+
+Form interactions should communicate progress, validation and completion.
+
+Animations must never prevent users from accessing information.
+
+Provide touch equivalents for hover-dependent interactions.
+
+Use lightweight CSS, SVG, Motion, GSAP or other appropriate technologies.
+
+Use Three.js only where a genuine visual benefit justifies it.
+
+---
+
+# PART THREE — COMPLETE WEBSITE ARCHITECTURE
+
+### 11 — BUILD AN ENTIRE WEBSITE, NOT A LANDING PAGE
+
+Develop a complete multi-page platform with nested routes, logical information architecture and functional navigation.
+
+Do not place everything on the homepage.
+
+Do not redirect every CTA to the Templates page.
+
+Every meaningful navigation item should lead to an appropriate destination.
+
+Create the following website structure.
+
+PUBLIC WEBSITE
+
+- Home
+- Explore Templates
+- Template Details
+- Template Live Preview
+- Use Cases
+- Individual Use Case Pages
+- How It Works
+- Interactive Features
+- Showcase and Inspiration
+- Pricing and Plans
+- Custom Design Services
+- About Pocket Foyer
+- Resources
+- Blog and Articles
+- Help Centre
+- Frequently Asked Questions
+- Contact
+- Public Microsite View
+- Privacy Policy
+- Terms of Service
+- Cookie Policy
+
+AUTHENTICATION
+
+- Sign In
+- Create Account
+- Email Verification
+- Forgot Password
+- Reset Password
+- Authentication Success
+- Authentication Error
+
+CUSTOMER DASHBOARD
+
+- Overview
+- My Events / My Experiences
+- All Projects
+- Draft Projects
+- Published Projects
+- Archived Projects
+- Explore Templates
+- Saved Templates
+- Invitations and Guests
+- Registrations
+- QR Validation
+- Analytics
+- Custom Design Requests
+- Notifications
+- Profile
+- Account Settings
+- Security Settings
+- Plans and Billing
+- Help and Support
+
+PROJECT CREATION
+
+- Choose Purpose
+- Select Template
+- Template Details
+- Content Configuration
+- Media Upload
+- Personalisation
+- Live Preview
+- Registration Settings
+- Sharing Settings
+- Publishing Review
+- Publish Success
+
+OPTIONAL PRO BUILDER
+
+- Create from Scratch
+- Visual Editor
+- Section Library
+- Interactive Elements Library
+- Page Settings
+- Responsive Preview
+- Save and Publish
+
+ADMINISTRATION
+
+- Admin Overview
+- User Management
+- Template Management
+- Template Importer
+- Category Management
+- Project Management
+- Plan Management
+- Payment Confirmation
+- Custom Order Management
+- Enquiries
+- Support Requests
+- Content Management
+- Platform Settings
+- Activity Logs
+
+All these pages must have meaningful content, functional controls, appropriate navigation and complete demonstration states.
+
+Use nested routes and reusable page layouts instead of one enormous application component.
+
+---
+
+# PART FOUR — THE HOMEPAGE
+
+### 12 — CREATE A REMARKABLE MULTI-SECTION HOMEPAGE
+
+The homepage must contain at least 16 thoughtfully designed sections.
+
+Every section must have its own purpose, composition, storytelling method and visual treatment.
+
+Do not repeat the same information using different words.
+
+Do not make every section consist of a heading, paragraph and three cards.
+
+Develop the homepage as an engaging journey through what Pocket Foyer is, why it exists, what people can create, how it works and why they should use it.
+
+SECTION 01 — THE HERO: ONE LINK. A WORLD OF EXPERIENCES.
+
+Create an unforgettable opening composition.
+
+Use exceptional typography, a balanced grid and a distinctive visual system that immediately communicates what Pocket Foyer does.
+
+Build a layered arrangement of interactive miniature microsites.
+
+Show different purposes:
+
+- A wedding invitation
+- A fragrance product launch
+- A business showcase
+- A music release
+- A birthday experience
+
+Each miniature experience should have a different visual identity.
+
+Allow visitors to interact with the previews.
+
+Hovering or tapping a preview should produce an engaging transformation.
+
+Do not use repetitive generic browser mockups.
+
+Explore overlapping digital windows, perspective, architectural frames and moving visual planes.
+
+Include:
+
+- Primary CTA: Create an Experience
+- Secondary CTA: Explore Templates
+
+Keep the headline immediately understandable.
+
+SECTION 02 — THE POSSIBILITY OF ONE LINK
+
+Create a compelling editorial section explaining the philosophy of Pocket Foyer.
+
+Suggested direction:
+
+Not everything needs a website.
+Some things simply deserve a space of their own.
+
+Present examples of meaningful moments, announcements, launches and ideas.
+
+Use a strong typographic composition, intentional whitespace and visual storytelling rather than service cards.
+
+Animate selected words or images as the visitor scrolls.
+
+SECTION 03 — WHAT ARE YOU SHARING?
+
+Create a playful interactive purpose selector.
+
+Options may include:
+
+- An occasion
+- A celebration
+- A business
+- A product
+- A release
+- An event
+- A personal story
+- Something unexpected
+
+Use beautifully designed interactive buttons or visual tiles.
+
+When a visitor selects an option, dynamically change the accompanying imagery, text and recommended experiences.
+
+Provide links to relevant filtered templates and detailed use-case pages.
+
+SECTION 04 — THE TEMPLATE GALLERY
+
+Create an immersive, visually diverse template gallery.
+
+Include realistic previews of professionally designed microsites.
+
+Do not force all template preview compositions into the same visual format.
+
+Use a carefully controlled combination of portrait, landscape and editorial preview cards.
+
+Support category filtering, hover or tap previews and quick template exploration.
+
+Each template should display:
+
+- Name
+- Category
+- Plan availability
+- Relevant interactive features
+- Preview action
+- Save action
+
+Create a clear link to the full template library.
+
+SECTION 05 — THE EXPERIENCE LAB
+
+Build an interactive playground where visitors can experience actual elements available within Pocket Foyer templates.
+
+Include working miniature demonstrations of:
+
+- Opening an invitation envelope
+- Rotating a product
+- Scratching a hidden message
+- Flipping a photograph
+- Opening a digital magazine
+- Dragging an interactive object
+- Revealing a surprise
+- Interacting with animated typography
+
+These must be actual interactions, not static illustrations.
+
+Create a distinct playful visual environment for this section.
+
+Allow visitors to discover capabilities through participation rather than reading a feature list.
+
+SECTION 06 — HOW IT WORKS
+
+Explain the primary platform workflow:
+
+1. Choose an experience.
+2. Add your details.
+3. Make it yours.
+4. Publish and share.
+
+Use an animated process visualisation showing content gradually transforming into a completed microsite.
+
+Avoid four ordinary cards placed side by side.
+
+Consider a sticky visual panel that evolves as users scroll through each step.
+
+Communicate that no design or coding knowledge is required.
+
+SECTION 07 — FROM DETAILS TO EXPERIENCE
+
+Create a functional interactive demonstration of Pocket Foyer's main value proposition.
+
+On one side, display a beautifully designed simplified content form.
+
+On the other side, display a live microsite preview.
+
+Allow the visitor to change:
+
+- Name or title
+- Date
+- Short description
+- Theme colour
+- Image selection
+
+Immediately update the preview.
+
+Allow switching between at least three different microsite styles.
+
+This should demonstrate that users are filling in content rather than designing the entire website themselves.
+
+SECTION 08 — BUILT FOR WHAT MATTERS
+
+Create a unified collection of use cases without dividing Pocket Foyer into separate brands.
+
+Explore business, events, entertainment, personal stories, professional experiences and unconventional announcements.
+
+Use a dynamic editorial mosaic with distinct images, interactive headings and meaningful navigation.
+
+Each use case must lead to its own dedicated page with relevant information and curated templates.
+
+SECTION 09 — THE SHARING EXPERIENCE
+
+Demonstrate what happens after a microsite is published.
+
+Show a unique link transforming into different contexts:
+
+- WhatsApp message
+- Social media post
+- Email announcement
+- QR code
+- Mobile browser
+- Desktop browser
+
+Use fictional shareable links for the prototype.
+
+Explain public accessibility without requiring recipients to create accounts.
+
+Create interactive copy-link and share demonstrations.
+
+SECTION 10 — MORE THAN SOMETHING BEAUTIFUL
+
+Demonstrate functional capabilities that can be included in experiences.
+
+Examples:
+
+- RSVP
+- Guest registration
+- Attendance tracking
+- QR check-in
+- Countdown
+- Contact enquiries
+- Product showcases
+- Media previews
+- Analytics
+- Calendar integration
+
+Present these through an interactive interface composition inspired by an actual event or campaign management workflow.
+
+Do not repeat content already explained in the template gallery or experience lab.
+
+SECTION 11 — THE CREATIVE SHOWCASE
+
+Present a curated collection of fictional Pocket Foyer projects.
+
+Treat this as an inspiration gallery or digital exhibition.
+
+Include multiple realistic creative directions and use cases.
+
+Allow visitors to open full project previews, inspect the experience and discover the template used.
+
+Label all demonstration projects appropriately.
+
+Do not invent real customer endorsements.
+
+SECTION 12 — THE FREEDOM TO GO FURTHER
+
+Introduce optional advanced creative functionality for Pro users.
+
+Show a beautifully designed representation of the visual builder, interactive elements library and section controls.
+
+Explain that users can optionally customise further or build from scratch.
+
+Do not suggest that ordinary users must manually design their experiences.
+
+SECTION 13 — MADE FOR YOUR WORLD
+
+Show how Pocket Foyer can be useful across different cultures, industries, occasions and creative communities.
+
+Use authentic, realistic, internationally relevant imagery, including contemporary African representation.
+
+Avoid generic stock-photo compositions.
+
+Create a visually striking storytelling section with varied human contexts.
+
+SECTION 14 — CUSTOM EXPERIENCES
+
+Introduce Pocket Foyer's custom design service for customers who want a bespoke experience.
+
+Show distinctive examples of high-end creative possibilities.
+
+Provide a dedicated CTA leading to the Custom Design page and request form.
+
+SECTION 15 — PLANS AND PRICING
+
+Introduce clear Free and Pro plan options.
+
+Use configurable fictional pricing where necessary.
+
+Do not overcrowd pricing cards with dozens of feature bullet points.
+
+Highlight meaningful differences.
+
+Include a link to the complete Plans page and feature comparison.
+
+SECTION 16 — QUESTIONS, BEAUTIFULLY ANSWERED
+
+Create a thoughtfully designed FAQ section.
+
+Use custom expandable panels, meaningful transitions and proper keyboard accessibility.
+
+Include questions about:
+
+- Technical knowledge
+- Creating an experience
+- Sharing links
+- Editing after publishing
+- Free and Pro templates
+- Guest registration
+- Custom designs
+- Mobile compatibility
+
+SECTION 17 — YOUR NEXT IDEA STARTS HERE
+
+Create a memorable final call-to-action section.
+
+Use dramatic colour contrast, expressive typography and an interactive branded visual.
+
+Reintroduce the Pocket Foyer foyer metaphor in a new form.
+
+Create an animated visual entrance into the creation experience.
+
+SECTION 18 — FOOTER
+
+Design a substantial, professionally organised footer.
+
+Include:
+
+- Pocket Foyer identity
+- Short brand statement
+- Product links
+- Explore links
+- Resources
+- Company links
+- Support links
+- Legal links
+- Social media links
+- Newsletter subscription
+- Back-to-top interaction
+
+Use thoughtful hierarchy.
+
+Do not make the footer look like an afterthought.
+
+---
+
+# PART FIVE — PUBLIC WEBSITE PAGES
+
+### 13 — TEMPLATE LIBRARY
+
+Build an extensive, visually sophisticated template discovery experience.
+
+Create at least 24 diverse demonstration template entries across different categories.
+
+Build fully functional demonstration experiences for at least 10 of them, and ensure remaining entries have meaningful detail pages and labelled preview states.
+
+Template categories should include:
+
+- Weddings and Celebrations
+- Events and Conferences
+- Business and Brands
+- Products and Promotions
+- Entertainment and Releases
+- Professional and Portfolio
+- Personal Stories
+- Seasonal Experiences
+- Culture and Community
+- Unconventional Experiences
+
+Provide:
+
+- Search
+- Category filtering
+- Plan filtering
+- Style filtering
+- Feature filtering
+- Sorting
+- Saved templates
+- Recently viewed templates
+- Featured templates
+- New templates
+- Clear filter controls
+- Empty search states
+
+Use custom-designed dropdowns and filters that follow the Pocket Foyer visual language.
+
+Do not use unstyled native dropdowns where a custom accessible component is appropriate.
+
+The template gallery should feel like exploring a curated creative marketplace.
+
+Avoid duplicate imagery and repetitive template designs.
+
+### 14 — TEMPLATE DETAILS PAGE
+
+Create a dedicated details page for each template.
+
+Include:
+
+- Large visual preview
+- Template name
+- Description
+- Category
+- Plan availability
+- Key features
+- Interactive capabilities
+- Supported content fields
+- Mobile and desktop preview
+- Related templates
+- Save action
+- Full live preview
+- Use This Template button
+
+Allow users to inspect a template without committing to creating an account.
+
+When an unauthenticated user selects Use This Template, preserve their selected template through the authentication process and return them to the creation workflow after sign-in.
+
+### 15 — FULL TEMPLATE PREVIEW
+
+Create an immersive preview environment.
+
+The actual template design should occupy the main visual area.
+
+Provide a minimal preview toolbar containing:
+
+- Exit preview
+- Template name
+- Desktop preview
+- Tablet preview
+- Mobile preview
+- Restart experience
+- Save template
+- Use This Template
+
+Avoid letting the Pocket Foyer visual style interfere with an individual template's creative identity.
+
+Allow interactive opening sequences, closing experiences, animations and functional demonstration controls.
+
+Isolate template styles and prevent them from affecting the parent website.
+
+### 16 — USE CASE PAGES
+
+Create dedicated use-case pages for different audiences and purposes.
+
+Each page should have unique relevant content, imagery, examples and template recommendations.
+
+Do not reuse the exact same layout with only a changed heading.
+
+For example:
+
+A wedding use-case page may have romantic editorial storytelling.
+
+A business showcase page may have structured professional compositions.
+
+A product launch page may have cinematic product reveals.
+
+A music release page may use experimental typography and album artwork.
+
+Each page should remain recognisably part of Pocket Foyer.
+
+Include appropriate benefits, example experiences, relevant features, FAQs and CTAs.
+
+### 17 — HOW IT WORKS PAGE
+
+Create a detailed guided experience explaining the complete journey.
+
+From discovering a template to publishing and sharing.
+
+Include interactive demonstrations, realistic interface previews, content configuration examples, registration setup and publishing explanations.
+
+Use visual storytelling rather than walls of text.
+
+### 18 — FEATURES PAGE
+
+Organise features by their purpose, not just a long list.
+
+Explain:
+
+- Creating experiences
+- Personalising content
+- Interactive presentation
+- Sharing and discovery
+- Managing guests
+- Measuring performance
+- Advanced creative control
+
+Create interactive feature demonstrations.
+
+Clearly distinguish between available features, optional features and Pro functionality.
+
+### 19 — SHOWCASE AND INSPIRATION
+
+Create a professionally curated inspiration library.
+
+Use fictional demonstration projects rather than fabricated real customer claims.
+
+Allow browsing by category, style and purpose.
+
+Include full project previews, creative descriptions and links to relevant templates.
+
+Make this page feel like a digital creative exhibition.
+
+### 20 — PRICING AND PLANS
+
+Create a clear, elegant Plans page.
+
+Include Free and Pro options.
+
+Keep pricing configurable.
+
+Provide monthly and annual billing options where appropriate.
+
+Include:
+
+- Concise plan descriptions
+- Essential feature comparison
+- Template access information
+- Publishing limits
+- Advanced builder access
+- Registration capabilities
+- Analytics access
+- Custom design availability
+- Frequently asked billing questions
+
+Make all plan selection interactions functional in demonstration mode.
+
+Never process real payments.
+
+### 21 — CUSTOM DESIGN SERVICES
+
+Create a premium service page for bespoke microsite requests.
+
+Include:
+
+- Service introduction
+- Example custom experiences
+- Different project types
+- Design process
+- Request requirements
+- Expected workflow
+- Custom order form
+
+The form should collect:
+
+- Name
+- Email
+- Phone number
+- Project type
+- Project title
+- Description
+- Preferred style
+- Budget range
+- Expected delivery date
+- Required functionality
+- Optional reference files
+
+Validate all required fields.
+
+Show confirmation after submission.
+
+Store requests in the prototype's mock data system and display them in the user's dashboard and administration area.
+
+### 22 — RESOURCES, BLOG AND HELP CENTRE
+
+Create a substantial resources area with realistic demonstration content.
+
+Include:
+
+- Getting started guides
+- Template selection guides
+- Creating your first experience
+- Publishing and sharing
+- Guest registration
+- QR validation
+- Account management
+- Plans and billing
+- Troubleshooting
+- Creative inspiration
+
+Create a searchable help centre with categories and individual articles.
+
+Build an editorial blog with article listing, individual article pages and related articles.
+
+Use original dummy content rather than lorem ipsum.
+
+### 23 — ABOUT AND CONTACT
+
+Create a compelling About page explaining Pocket Foyer's purpose, philosophy, creative vision and approach.
+
+Do not fabricate company milestones or real team members.
+
+Use clearly fictional demonstration information where needed.
+
+Create a functional Contact page with:
+
+- General enquiry
+- Technical support
+- Business partnership
+- Custom design
+- Other enquiries
+
+Include validation, success states and mock message storage.
+
+### 24 — LEGAL AND SYSTEM PAGES
+
+Create professionally structured demonstration pages for:
+
+- Privacy Policy
+- Terms of Service
+- Cookie Policy
+- Community Guidelines
+- 404 Not Found
+- General Error
+- Maintenance
+
+Legal content must be clearly marked as illustrative and not legally reviewed.
+
+Create a memorable Pocket Foyer-specific 404 experience with an interactive visual and helpful navigation.
+
+---
+
+# PART SIX — NAVIGATION AND GLOBAL INTERFACE
+
+### 25 — PUBLIC NAVIGATION
+
+Design a fixed or intelligently sticky public navigation bar.
+
+Include:
+
+- Pocket Foyer logo
+- Explore
+- Use Cases
+- How It Works
+- Resources
+- Pricing
+- Sign In
+- Get Started
+
+Use meaningful nested dropdowns and mega menus.
+
+Dropdown menus should contain useful visual organisation, icons, descriptions and links.
+
+Develop a consistent custom dropdown design system.
+
+The Sign In action should have a visually distinct background or treatment rather than looking like an ordinary text link.
+
+Get Started should remain the primary CTA.
+
+Create appropriate hover, focus, active and expanded states.
+
+On mobile:
+
+- Keep the top navigation compact and organised.
+- Maintain essential actions on one line where possible.
+- Use a thoughtfully designed mobile navigation overlay.
+- Include smooth opening and closing transitions.
+- Prevent background scrolling when the navigation overlay is open.
+- Ensure nested menus remain accessible.
+
+### 26 — DASHBOARD NAVIGATION
+
+Create a professional dashboard layout with a persistent desktop sidebar.
+
+Organise navigation into logical groups:
+
+WORKSPACE
+
+- Overview
+- My Events / My Experiences
+- Templates
+- Saved Templates
+
+MANAGEMENT
+
+- Invitations
+- Registrations
+- Analytics
+
+SERVICES
+
+- Custom Design
+- Requests
+
+ACCOUNT
+
+- Profile
+- Plans
+- Settings
+- Help
+
+Keep navigation labels short.
+
+Use contained icons, visual active states, thoughtful spacing and collapsible groups where appropriate.
+
+The desktop sidebar should scroll independently from the main dashboard content.
+
+Keep the top dashboard bar fixed or sticky.
+
+On mobile, use a compact navigation system with an accessible slide-out menu or carefully designed mobile navigation.
+
+Do not compress the desktop sidebar into an unusable mobile layout.
+
+Maintain breadcrumbs across relevant nested pages.
+
+### 27 — GLOBAL UI COMPONENTS
+
+Create a complete reusable design system for:
+
+- Buttons
+- Input fields
+- Textareas
+- Search fields
+- Select menus
+- Multiselect controls
+- Date pickers
+- Time pickers
+- Checkboxes
+- Radio controls
+- Toggles
+- Sliders
+- File uploaders
+- Image selectors
+- Colour pickers
+- Tabs
+- Accordions
+- Pagination
+- Tooltips
+- Popovers
+- Dialogs
+- Drawers
+- Notifications
+- Toast messages
+- Status indicators
+- Progress indicators
+- Skeleton loaders
+- Empty states
+- Error states
+- Confirmation panels
+- Tables
+- Cards
+- Navigation menus
+
+Every component must include appropriate hover, focus, disabled, active, loading, success and error states.
+
+Use the Pocket Foyer colour system consistently.
+
+Avoid generic browser styling.
+
+Avoid unnecessary complexity.
+
+---
+
+# PART SEVEN — AUTHENTICATION AND ACCOUNT EXPERIENCE
+
+### 28 — SIGN-UP PAGE
+
+Create a distinctive sign-up experience.
+
+Use a creative split-screen composition or another sophisticated layout.
+
+One side may feature an evolving gallery of digital experiences, while the other contains the account creation form.
+
+Do not make authentication pages feel disconnected from the rest of Pocket Foyer.
+
+Include:
+
+- Full name
+- Email address
+- Password
+- Confirm password
+- Password visibility controls
+- Password strength indicator
+- Terms acceptance
+- Create account button
+- Sign-in link
+
+Validate:
+
+- Required fields
+- Email format
+- Password strength
+- Password confirmation
+- Existing demonstration accounts
+- Terms acceptance
+
+Show field-specific validation feedback.
+
+Provide loading and success states.
+
+### 29 — SIGN-IN PAGE
+
+Create a visually related but independently composed sign-in page.
+
+Include:
+
+- Email
+- Password
+- Password visibility
+- Remember me
+- Forgot password
+- Sign-in button
+- Create account link
+
+Create a functional demonstration authentication system.
+
+Validate credentials against the mock account system.
+
+Prevent unauthenticated access to protected customer routes within the prototype.
+
+Preserve intended destinations after authentication.
+
+### 30 — AUTHENTICATION EMAIL WORKFLOWS
+
+Simulate all six account-related email workflows:
+
+1. Account verification
+2. New account invitation
+3. Magic link sign-in
+4. Password recovery
+5. Email address change confirmation
+6. Reauthentication confirmation
+
+Create realistic branded email preview designs for each workflow.
+
+Create the corresponding website confirmation and verification screens.
+
+Because this is a prototype, introduce an accessible demonstration inbox or email simulator.
+
+When a user requests a password reset, for example, generate a mock email that can be opened to complete the simulated reset flow.
+
+Do not pretend actual emails have been sent.
+
+Use demonstration tokens with appropriate simulated expiration and single-use states.
+
+### 31 — ONBOARDING
+
+After account creation, introduce a short optional onboarding experience.
+
+Ask:
+
+- What would you like to create?
+- Are you creating for yourself, a business or someone else?
+- What type of experience interests you?
+
+Use attractive visual selections.
+
+Allow skipping.
+
+Recommend relevant templates based on answers.
+
+Create a welcoming dashboard entrance.
+
+---
+
+# PART EIGHT — CUSTOMER DASHBOARD
+
+### 32 — DASHBOARD OVERVIEW
+
+Create a distinctive, organised dashboard that feels like a creative workspace rather than a generic administration panel.
+
+Include:
+
+- Personalised welcome
+- Create New Experience CTA
+- Recent projects
+- Draft projects
+- Published experiences
+- Recent registrations
+- Project statistics
+- Recommended templates
+- Saved templates
+- Recent activity
+- Useful shortcuts
+
+Use meaningful contrast cards, responsive layouts and custom icons.
+
+Use realistic demonstration data.
+
+The dashboard should feel efficient, calm and purposeful.
+
+Do not overcrowd it.
+
+### 33 — MY EVENTS / MY EXPERIENCES
+
+Make this a primary destination within the customer dashboard.
+
+This is where all customer-created projects are managed, regardless of whether they are invitations, product launches, business showcases or other experiences.
+
+Include:
+
+- All projects
+- Drafts
+- Published
+- Archived
+
+Provide:
+
+- Search
+- Filters
+- Grid view
+- List view
+- Sort controls
+- Project status
+- Last modified date
+- Preview
+- Edit
+- Duplicate
+- Share
+- Archive
+- Delete
+
+Create a project action menu.
+
+Use confirmation dialogs for destructive actions.
+
+Make all demonstration actions work and persist.
+
+### 34 — INDIVIDUAL PROJECT MANAGEMENT
+
+Each project should have its own nested management area.
+
+Include:
+
+- Project Overview
+- Edit Content
+- Live Preview
+- Invitations
+- Guests and Registrations
+- QR Check-in
+- Analytics
+- Sharing
+- Project Settings
+
+Display relevant sections according to the project's type and enabled functionality.
+
+For example, a product showcase without guest registration should not unnecessarily display attendance management.
+
+Include a clear public link and publication status.
+
+### 35 — SAVED TEMPLATES
+
+Allow users to save and unsave templates.
+
+Display saved templates within their dashboard.
+
+Provide filtering, preview and creation actions.
+
+Persist saved states.
+
+Create appropriate empty states.
+
+### 36 — NOTIFICATIONS
+
+Develop a notification centre.
+
+Include demonstration notifications for:
+
+- New registration
+- Project publication
+- Payment confirmation
+- Custom order update
+- Account notification
+- Support response
+
+Allow marking individual notifications as read, marking all as read and filtering notifications.
+
+Include a compact notification dropdown in the global dashboard bar.
+
+---
+
+# PART NINE — THE CORE CREATION EXPERIENCE
+
+### 37 — CREATE AN EXPERIENCE
+
+Develop the most important workflow within Pocket Foyer.
+
+The primary journey must be guided, straightforward and content-focused.
+
+Users should not need to understand website design.
+
+Use a beautifully designed multi-step interface with meaningful progress indicators.
+
+STEP ONE — PURPOSE
+
+Ask the user what they want to create.
+
+Use visual categories and interactive selection components.
+
+STEP TWO — TEMPLATE
+
+Present relevant templates.
+
+Allow previewing, filtering and selecting.
+
+Respect Free and Pro availability.
+
+STEP THREE — CONTENT
+
+Automatically display the content fields required by the selected template.
+
+For a wedding invitation, show fields such as:
+
+- Couple's names
+- Wedding date
+- Ceremony details
+- Reception details
+- Venue
+- Photographs
+- Personal message
+- RSVP settings
+
+For a product launch:
+
+- Brand name
+- Product name
+- Description
+- Product imagery
+- Launch date
+- Specifications
+- Purchase link
+- Enquiry details
+
+For a music release:
+
+- Artist name
+- Album or single name
+- Release date
+- Cover artwork
+- Tracklist
+- Audio preview
+- Streaming links
+
+For a business showcase:
+
+- Business name
+- Business description
+- Services
+- Portfolio
+- Contact details
+- Business links
+
+Build the forms from configurable template schemas.
+
+Do not hard-code every creation form into one component.
+
+STEP FOUR — MEDIA
+
+Create a functional media upload system.
+
+Support images, video and audio where relevant.
+
+Include:
+
+- Drag-and-drop upload
+- File selection
+- Image preview
+- Replace file
+- Remove file
+- Reordering
+- Image cropping where practical
+- File size validation
+- File type validation
+
+Use browser-based prototype storage.
+
+STEP FIVE — PERSONALISATION
+
+Allow users to modify configurable options supported by the template.
+
+Examples:
+
+- Colour theme
+- Optional sections
+- Button labels
+- Background music
+- Intro sequence
+- Closing message
+- Display options
+
+Do not turn this into a compulsory visual editor.
+
+Preserve the selected template's design integrity.
+
+STEP SIX — REGISTRATION AND INTERACTION SETTINGS
+
+Allow enabling relevant functionality.
+
+Options may include:
+
+- Guest registration
+- RSVP
+- Contact form
+- Booking enquiry
+- Attendance limit
+- Registration deadline
+- Custom registration questions
+- QR validation
+
+Only show applicable options.
+
+STEP SEVEN — LIVE PREVIEW
+
+Create a responsive live preview.
+
+Allow desktop, tablet and mobile preview.
+
+Allow restarting the opening sequence.
+
+Show validation warnings for missing required content.
+
+Allow returning directly to the relevant editing section.
+
+STEP EIGHT — PUBLISHING
+
+Allow users to configure:
+
+- Project title
+- Unique URL slug
+- Social sharing title
+- Social sharing description
+- Social preview image
+- Public visibility
+- Optional unlisted visibility
+
+Validate URL slug availability.
+
+Prevent invalid publication.
+
+STEP NINE — SUCCESS
+
+Create a beautiful publication success experience.
+
+Use tasteful celebration motion and a visual transition that suggests a new experience has opened.
+
+Display:
+
+- Public link
+- Copy link
+- Open live experience
+- Share
+- Download QR code
+- Return to dashboard
+- Manage project
+
+Ensure published demonstration microsites are accessible through the prototype's public routes.
+
+Clearly indicate that the links are local demonstration routes unless the prototype has been externally deployed.
+
+### 38 — CREATION FLOW BEHAVIOUR
+
+Implement:
+
+- Automatic draft saving
+- Manual save
+- Back and next navigation
+- Step validation
+- Completion indicators
+- Unsaved changes warnings
+- Draft recovery
+- Contextual help
+- Optional field handling
+- Mobile optimisation
+- Live data binding
+- Preview updates
+
+Do not lose entered information when moving between steps.
+
+Do not display success messages if an operation has failed.
+
+---
+
+# PART TEN — INVITATIONS, REGISTRATION AND QR CHECK-IN
+
+### 39 — GUEST MANAGEMENT
+
+Create a complete guest management interface for eligible projects.
+
+Include:
+
+- Guest name
+- Email
+- Phone number
+- RSVP status
+- Registration date
+- Attendance status
+- Additional answers
+- QR validation status
+
+Provide:
+
+- Search
+- Filters
+- Sort
+- Add guest
+- Edit guest
+- Remove guest
+- Export CSV
+- Import demonstration guest lists
+- Bulk actions
+
+Create realistic dummy guest records.
+
+### 40 — REGISTRATION FORM CONFIGURATION
+
+Allow project owners to enable and configure registration forms.
+
+Support:
+
+- Text fields
+- Email fields
+- Phone number
+- Single selection
+- Multiple selection
+- Optional questions
+- Required questions
+- Custom confirmation message
+- Registration limits
+- Registration deadline
+
+Generate a working public demonstration form.
+
+Submitting the public form must create a corresponding registration record visible in the owner's dashboard.
+
+### 41 — QR VALIDATION
+
+Develop a functional demonstration check-in system.
+
+Generate unique QR codes for mock registrations.
+
+Create:
+
+- QR code display
+- Downloadable QR code
+- Check-in interface
+- Manual code entry
+- Camera scanning where browser permissions and available libraries support it
+- Successful validation state
+- Invalid code state
+- Already checked-in state
+
+Allow check-in status to update the guest management dashboard.
+
+Provide a manual input fallback.
+
+Do not imply that the prototype offers production-grade ticket security.
+
+---
+
+# PART ELEVEN — ANALYTICS
+
+### 42 — PROJECT ANALYTICS
+
+Create beautifully designed, meaningful analytics pages.
+
+Include:
+
+- Page views
+- Unique visitors
+- Registrations
+- RSVP responses
+- Conversion rate
+- Device distribution
+- Traffic source
+- Engagement
+- Popular projects
+
+Use clearly labelled simulated analytics data.
+
+Provide date range filters and project selection.
+
+Use thoughtful charts with accessible labels and consistent styling.
+
+Do not overcrowd the interface with unnecessary statistics.
+
+Where practical, increment local demonstration counters when public experiences are viewed or interacted with.
+
+---
+
+# PART TWELVE — OPTIONAL PRO CREATIVE BUILDER
+
+### 43 — THE VISUAL BUILDER
+
+Create a separate advanced builder for users who want greater creative control.
+
+The builder should be visually sophisticated and functional.
+
+Use a desktop workspace consisting of:
+
+LEFT PANEL
+
+- Page sections
+- Section library
+- Interactive elements
+- Media
+- Layer organisation
+
+CENTRAL CANVAS
+
+- Live editing preview
+- Desktop, tablet and mobile modes
+- Section selection
+- Inline content editing where appropriate
+
+RIGHT PANEL
+
+- Content settings
+- Visual styling
+- Animation settings
+- Visibility
+- Interaction configuration
+
+TOP BAR
+
+- Project name
+- Save
+- Undo
+- Redo
+- Preview
+- Publish
+
+Support functional demonstration capabilities such as:
+
+- Add section
+- Remove section
+- Duplicate section
+- Reorder sections
+- Edit text
+- Change image
+- Change supported colours
+- Configure buttons
+- Enable animations
+- Hide sections
+- Preview responsiveness
+- Undo and redo
+
+Include reusable section types:
+
+- Hero
+- Editorial content
+- Gallery
+- Timeline
+- Countdown
+- Video
+- Audio player
+- Product showcase
+- Speaker showcase
+- Registration
+- Contact
+- Frequently asked questions
+- Closing message
+
+Create an interactive elements library featuring:
+
+- Flip card
+- Envelope
+- Scratch reveal
+- Interactive sticker
+- Floating object
+- Animated text
+- Confetti
+- Expandable image
+- Swipe gallery
+- Draggable element
+
+Implement a practical, working subset thoroughly rather than creating dozens of non-functional controls.
+
+Clearly distinguish any unsupported demonstration features.
+
+The builder must not replace Pocket Foyer's simpler guided creation experience.
+
+---
+
+# PART THIRTEEN — ACCOUNT, BILLING AND SUPPORT
+
+### 44 — PROFILE AND ACCOUNT SETTINGS
+
+Create pages for:
+
+- Profile information
+- Profile picture
+- Display name
+- Email address
+- Password
+- Notification preferences
+- Security settings
+- Account preferences
+- Account deletion
+
+Provide validation, confirmation and persistent demonstration updates.
+
+Changing an email address should trigger the mock email confirmation workflow.
+
+Changing a password should require appropriate demonstration verification.
+
+Account deletion must require an explicit confirmation.
+
+### 45 — PLANS AND BILLING
+
+Create a customer billing area.
+
+Include:
+
+- Current plan
+- Plan benefits
+- Usage information
+- Upgrade options
+- Billing history
+- Payment status
+- Downloadable demonstration invoices
+- Bank transfer instructions
+- Payment confirmation submission
+
+Use fictional payment information clearly marked as demonstration data.
+
+Do not display real payment account details.
+
+Do not process actual payments.
+
+Create a mock bank transfer workflow:
+
+1. User selects a plan.
+2. Demonstration payment instructions appear.
+3. User submits a payment reference and optional proof.
+4. Request appears in the administration area.
+5. Administrator approves or rejects.
+6. User's plan and payment status update.
+7. Notification appears in the user's account.
+
+### 46 — SUPPORT AND CUSTOM REQUESTS
+
+Create a customer support area.
+
+Allow users to:
+
+- Create a support request
+- Select a category
+- Provide a description
+- Attach reference files
+- View previous requests
+- Read mock responses
+- Reply to support threads
+- Track status
+
+Create a similar management flow for custom design requests.
+
+Include realistic status labels:
+
+- Received
+- Under Review
+- In Progress
+- Awaiting Feedback
+- Completed
+- Closed
+
+---
+
+# PART FOURTEEN — COMPLETE ADMINISTRATION SYSTEM
+
+### 47 — ADMIN DESIGN
+
+Create a dedicated administration interface with a clear and professional visual identity derived from Pocket Foyer.
+
+The administration environment should prioritise efficiency, clarity, information hierarchy and operational control.
+
+Use the same design system while reducing decorative motion.
+
+Provide a mock administrator account and a visible demonstration method to access it.
+
+Keep administrative routes separate from customer routes.
+
+### 48 — ADMIN OVERVIEW
+
+Include:
+
+- Total users
+- Active users
+- Published projects
+- Draft projects
+- Available templates
+- Pending payments
+- Custom design requests
+- Support enquiries
+- Recent administrative activity
+
+Provide relevant charts, filters and actionable shortcuts.
+
+### 49 — USER MANAGEMENT
+
+Create a searchable user management system.
+
+Include:
+
+- User details
+- Account status
+- Current plan
+- Project count
+- Registration date
+- Last activity
+- Account actions
+
+Allow mock administrative actions such as:
+
+- View user
+- Change plan
+- Suspend account
+- Restore account
+- Add internal note
+
+Require confirmation for sensitive actions.
+
+Record administrative actions in a demonstration activity log.
+
+### 50 — TEMPLATE MANAGEMENT
+
+Create a comprehensive template management workspace.
+
+Include:
+
+- All templates
+- Draft templates
+- Published templates
+- Archived templates
+- Categories
+- Tags
+- Free and Pro assignment
+- Template metadata
+- Preview image
+- Live preview
+- Supported features
+- Configuration fields
+- Version information
+
+Allow administrators to create template records, edit metadata, change plan availability, publish, archive and duplicate records.
+
+Do not overwrite existing published project content when editing a template's metadata.
+
+### 51 — TEMPLATE IMPORTER
+
+Create a sophisticated template import interface for importing external Pocket Foyer template packages generated using Google AI Studio or other tools.
+
+The importer should support single and bulk ZIP package selection.
+
+Design the workflow:
+
+1. Upload package.
+2. Inspect package contents.
+3. Detect manifest.
+4. Validate configuration.
+5. Validate editable field schema.
+6. Review dependencies.
+7. Review assets.
+8. Display compatibility warnings.
+9. Inspect preview information.
+10. Assign category.
+11. Assign Free or Pro.
+12. Create draft template record.
+13. Review before publication.
+
+Recognise the following proposed package structure:
+
+- template.manifest.json
+- template.config.json
+- template.schema.json
+- assets/
+- source files
+- README.md
+
+Implement functional browser-side ZIP inspection, metadata extraction and JSON validation using an appropriate library.
+
+Display real validation results for the implemented checks.
+
+Create example valid and invalid template packages or fixtures.
+
+Do not execute arbitrary uploaded JavaScript or run arbitrary build commands inside the browser or administration interface.
+
+If isolated compilation is not available, clearly simulate that stage and mark it as requiring a future secure build service.
+
+The prototype must demonstrate a realistic import workflow without falsely claiming to support secure execution of arbitrary template source code.
+
+### 52 — PROJECT MANAGEMENT
+
+Allow administrators to inspect fictional platform projects.
+
+Include:
+
+- Project title
+- Owner
+- Template
+- Category
+- Publication status
+- Creation date
+- Last updated
+- Public preview
+
+Allow appropriate demonstration moderation actions.
+
+### 53 — PAYMENT MANAGEMENT
+
+Create a payment confirmation queue.
+
+Display:
+
+- Customer
+- Selected plan
+- Amount
+- Payment reference
+- Submitted date
+- Uploaded proof
+- Status
+
+Allow an administrator to approve or reject demonstration submissions.
+
+Approving payment should update the user's plan, billing history and notifications.
+
+### 54 — CUSTOM ORDERS AND ENQUIRIES
+
+Create management interfaces for custom design requests, general enquiries and support tickets.
+
+Allow:
+
+- Viewing requests
+- Changing status
+- Assigning a fictional team member
+- Adding internal notes
+- Responding to the customer
+- Filtering
+- Searching
+
+Ensure changes are reflected in the corresponding customer dashboard.
+
+### 55 — CONTENT MANAGEMENT
+
+Create functional demonstration management for:
+
+- Blog posts
+- Help centre articles
+- FAQs
+- Featured templates
+- Showcase entries
+- Homepage announcements
+- Categories
+- Platform notices
+
+Allow adding, editing, previewing and publishing demonstration content.
+
+### 56 — ADMIN SETTINGS AND ACTIVITY LOGS
+
+Create platform configuration pages for:
+
+- Brand settings
+- Template categories
+- Plan configuration
+- Feature availability
+- Registration limits
+- Contact information
+- Social links
+- Email template previews
+- Maintenance notices
+
+Provide a searchable activity log recording mock administrative actions and their timestamps.
+
+---
+
+# PART FIFTEEN — DEMONSTRATION DATA AND FUNCTIONALITY
+
+### 57 — EVERYTHING MUST FEEL REAL
+
+This is a complete functional prototype.
+
+Use realistic fictional information across every page.
+
+Do not use lorem ipsum.
+
+Create demonstration data for:
+
+- Users
+- Administrators
+- Templates
+- Projects
+- Registrations
+- Guest lists
+- Analytics
+- Notifications
+- Payments
+- Custom design requests
+- Support tickets
+- Blog posts
+- Help articles
+- Showcase projects
+
+Use diverse names, realistic brands, believable dates, relevant descriptions and appropriately selected images.
+
+Clearly label fictional claims, simulated statistics and demonstration-only information.
+
+Create a unified mock data layer that connects all areas of the application.
+
+Do not use disconnected static arrays where data needs to update across pages.
+
+For example:
+
+- A saved template should appear in Saved Templates.
+- A newly created project should appear in My Experiences.
+- Publishing a project should create a public demonstration route.
+- Submitting an RSVP should update the project's guest list.
+- Checking in a guest should update attendance.
+- Submitting a payment should appear in the admin queue.
+- Approving payment should update the customer's plan.
+- Submitting a custom design request should appear in both customer and administrator views.
+- Changing a notification should update unread counts.
+- Editing a project should update its public preview.
+
+### 58 — MOCK ACCOUNT SYSTEM
+
+Create clearly labelled demonstration accounts.
+
+Include:
+
+- A Free user
+- A Pro user
+- An Administrator
+
+Provide a demonstration access panel or documented credentials.
+
+Support creating new mock accounts, signing in, signing out, resetting passwords and changing account information.
+
+Use browser-based persistence for prototype data.
+
+Use IndexedDB or another appropriate browser storage mechanism for larger media and structured records.
+
+Do not collect real passwords.
+
+Do not describe client-side route protection or local authentication as production-grade security.
+
+Keep authentication and data access behind replaceable service interfaces to simplify future integration with a genuine backend.
+
+### 59 — VALIDATION AND SYSTEM FEEDBACK
+
+Every form must have appropriate validation.
+
+Provide meaningful:
+
+- Required field errors
+- Invalid format errors
+- Duplicate value errors
+- Password errors
+- Upload errors
+- Invalid date errors
+- Confirmation dialogs
+- Loading states
+- Success states
+- Failure states
+- Empty states
+
+Buttons must perform their intended actions.
+
+Do not create dead-end navigation.
+
+Do not use decorative buttons that do nothing.
+
+Where a real external integration cannot be implemented in prototype mode, provide a clearly labelled mock equivalent that demonstrates the intended workflow.
+
+### 60 — RESET DEMONSTRATION
+
+Include a convenient demonstration reset function in an appropriate settings or developer area.
+
+Allow resetting the prototype to its original sample data after confirmation.
+
+This will make it possible to test complete workflows repeatedly.
+
+---
+
+# PART SIXTEEN — RESPONSIVENESS AND ACCESSIBILITY
+
+### 61 — MOBILE-FIRST EXPERIENCE
+
+Pocket Foyer must look exceptional on mobile devices.
+
+Do not create a beautiful desktop website and then shrink it to mobile dimensions.
+
+Design intentionally for:
+
+- Small mobile screens
+- Standard smartphones
+- Large smartphones
+- Tablets
+- Laptops
+- Desktop displays
+
+Create appropriate responsive compositions.
+
+On smaller devices:
+
+- Simplify complex decorative arrangements.
+- Preserve visual hierarchy.
+- Maintain comfortable touch targets.
+- Replace hover interactions with tap or touch equivalents.
+- Prevent unwanted horizontal scrolling.
+- Use responsive typography.
+- Make forms easy to complete.
+- Optimise dashboard navigation.
+- Keep important actions accessible.
+- Preserve the creative character of each page.
+
+Do not force desktop mode.
+
+### 62 — ACCESSIBILITY
+
+Implement:
+
+- Semantic HTML
+- Accessible form labels
+- Keyboard navigation
+- Visible focus states
+- Appropriate contrast
+- Alternative text
+- Accessible dialogs
+- Escape-to-close behaviour
+- Screen reader-friendly controls
+- Reduced-motion support
+- Touch-friendly controls
+
+Do not rely on colour alone to communicate status.
+
+---
+
+# PART SEVENTEEN — TECHNICAL ARCHITECTURE
+
+### 63 — DEVELOPMENT STACK
+
+Use a modern, modular and maintainable frontend architecture.
+
+A suitable preferred stack is:
+
+- React
+- TypeScript
+- Vite
+- React Router
+- CSS variables and a consistent design-token system
+- Tailwind CSS or thoughtfully structured CSS
+- Motion or GSAP
+- Appropriate accessible UI primitives
+- A lightweight state management solution where necessary
+- IndexedDB and local storage for prototype persistence
+- Appropriate chart, QR and ZIP handling libraries
+
+Select dependencies intentionally.
+
+Avoid unnecessary packages.
+
+Use Material UI principles, Radix-style accessibility, contemporary interaction patterns and professional component design where helpful, but do not make Pocket Foyer look like an unmodified component library.
+
+### 64 — PROJECT ORGANISATION
+
+Create a clear source code structure separating:
+
+- Public pages
+- Authentication pages
+- Customer dashboard
+- Administration pages
+- Project creation
+- Template previews
+- Public microsites
+- Visual builder
+- Shared components
+- Layouts
+- Design tokens
+- Animation utilities
+- Mock data
+- Service interfaces
+- Validation schemas
+- Assets
+- Types
+- Routes
+- Utilities
+
+Do not place the entire platform in App.tsx.
+
+Use reusable, modular components.
+
+Maintain a single coherent design system.
+
+Separate functionality, data and presentation.
+
+### 65 — FUTURE INTEGRATION
+
+Prepare the prototype for future integration with a real Pocket Foyer backend.
+
+Separate service interfaces for:
+
+- Authentication
+- User accounts
+- Templates
+- Projects
+- Registrations
+- Media storage
+- Payments
+- Notifications
+- Analytics
+- Support
+- Administration
+
+Implement mock adapters for the prototype.
+
+Make it possible to replace the mock adapters with genuine API integrations later without redesigning the interface.
+
+Ensure the frontend can be built for static deployment on Cloudflare Pages with appropriate SPA routing.
+
+Do not require Gemini API access or any paid AI API for the ordinary website functionality.
+
+Do not hard-code secrets, API keys or credentials.
+
+### 66 — TEMPLATE ARCHITECTURE
+
+Build demonstration templates as independently styled reusable experiences.
+
+Each template should accept structured configuration data.
+
+Separate:
+
+- Template metadata
+- Template design
+- Editable content schema
+- Default demonstration content
+- Assets
+- Enabled features
+- Integration callbacks
+
+Use this structure to automatically generate relevant content forms.
+
+Create style isolation so one template's CSS does not affect another template or the main Pocket Foyer website.
+
+### 67 — VISUAL ASSETS
+
+Use high-quality, relevant, appropriately licensed or original visual assets.
+
+Every template and major showcase should have its own visual identity and relevant imagery.
+
+Do not recycle wedding photography into product launches.
+
+Do not reuse unrelated template imagery.
+
+Avoid low-quality images, excessive placeholder graphics and generic AI-looking illustrations.
+
+Prefer authentic, realistic photographs, sophisticated artwork and meaningful visual compositions.
+
+Provide graceful image-loading and fallback states.
+
+Document external asset dependencies.
+
+### 68 — PERFORMANCE
+
+Optimise for excellent perceived and actual performance.
+
+Implement:
+
+- Lazy-loaded routes
+- Lazy-loaded media
+- Optimised images
+- Efficient animations
+- Appropriate code splitting
+- Lightweight dependencies
+- Cleanup of animation listeners
+- Skeleton loading states
+- Efficient data access
+- Graceful fallback behaviour
+
+Do not let creative animation make ordinary navigation slow.
+
+---
+
+# PART EIGHTEEN — DESIGN QUALITY CONTROL
+
+### 69 — THINGS YOU MUST NOT DO
+
+Do not:
+
+- Generate a generic AI landing page.
+- Create only a homepage.
+- Use repetitive rows of identical cards.
+- Make every section look the same.
+- Repeat the same marketing message throughout the website.
+- Redirect every button to Templates.
+- Use lifeless plain icons everywhere.
+- Create disconnected pages.
+- Use inconsistent dropdown designs.
+- Ignore mobile responsiveness.
+- Use excessive rounded corners.
+- Use excessive gradients.
+- Add meaningless glowing elements.
+- Introduce unnecessary dashboard complexity.
+- Overcrowd the interface.
+- Use lorem ipsum.
+- Create non-functional buttons.
+- Fake successful operations.
+- Make the creation process dependent on design knowledge.
+- Treat Pocket Foyer exclusively as a wedding invitation website.
+- Make the Free plan unnecessarily complicated.
+- Reuse visual assets across unrelated templates.
+- Compromise usability for decorative animation.
+- Claim simulated authentication or payments are production-ready.
+
+### 70 — CREATIVE EXPECTATIONS
+
+Before implementation, establish an internal creative design direction for Pocket Foyer.
+
+Determine:
+
+- Signature visual metaphor
+- Typography system
+- Colour philosophy
+- Layout principles
+- Motion language
+- Iconography
+- Button treatments
+- Surface treatments
+- Navigation design
+- Interaction behaviour
+- Marketing storytelling
+- Dashboard hierarchy
+- Mobile adaptation
+
+Use this direction consistently.
+
+Take creative risks where appropriate.
+
+Invent additional interactive components and visual compositions beyond the examples provided.
+
+The supplied ideas are creative foundations, not limitations.
+
+Every major page should contain at least one distinctive design detail appropriate to its purpose.
+
+Create memorable transitions between public pages.
+
+Create polished feedback animations for successful user actions.
+
+Create thoughtful empty states.
+
+Create a website that feels alive without becoming overwhelming.
+
+### 71 — FUNCTIONAL ACCEPTANCE TESTS
+
+Before considering the prototype complete, test the following complete user journeys:
+
+TEST 01
+
+New visitor opens homepage, skips or completes splash, explores templates, previews a template, creates an account and returns to the selected template.
+
+TEST 02
+
+User completes the guided creation process, saves a draft, reloads the browser and successfully resumes.
+
+TEST 03
+
+User publishes an experience and opens its public demonstration link.
+
+TEST 04
+
+A visitor submits a registration form and the project owner sees the registration in their dashboard.
+
+TEST 05
+
+A registered guest receives a demonstration QR code and the owner validates check-in.
+
+TEST 06
+
+User saves and removes templates.
+
+TEST 07
+
+User requests a password reset, accesses the demonstration email inbox and successfully changes their password.
+
+TEST 08
+
+User submits a mock plan payment, administrator confirms it and the user's account updates to Pro.
+
+TEST 09
+
+User submits a custom design request and sees administrative updates.
+
+TEST 10
+
+Administrator creates and edits a template record, validates an example ZIP package and manages template publication.
+
+TEST 11
+
+Pro user opens the advanced builder, adds and reorders sections, edits content, previews and saves the project.
+
+TEST 12
+
+User changes account settings and notification preferences.
+
+TEST 13
+
+Public navigation, dropdowns, footer links and nested routes all lead to meaningful destinations.
+
+TEST 14
+
+All major workflows remain usable on mobile devices.
+
+TEST 15
+
+Invalid forms display appropriate errors and prevent incorrect submission.
+
+TEST 16
+
+The website respects reduced-motion settings and remains navigable without animation.
+
+TEST 17
+
+The project builds successfully without unresolved imports, missing dependencies or TypeScript errors.
+
+TEST 18
+
+Resetting demonstration data restores the original prototype correctly.
+
+---
+
+# PART NINETEEN — FINAL EXECUTION
+
+### 72 — BUILD THE WEBSITE
+
+Do not respond with a design proposal, explanation, conceptual mockup or list of recommendations alone.
+
+Implement the complete Pocket Foyer platform.
+
+Build the actual working application with navigable pages, reusable components, beautiful layouts, creative interactions, validated forms, mock authentication, persistent demonstration data, functional project creation, customer dashboards and administration.
+
+Use realistic dummy content throughout.
+
+Make this a complete interactive product prototype that can be explored, tested and evaluated.
+
+Work through the platform in logical implementation phases.
+
+First establish the design system, routing, global navigation and mock data architecture.
+
+Then develop the public website.
+
+Then authentication.
+
+Then the dashboard and creation workflow.
+
+Then the management tools, Pro builder and administration.
+
+Then perform a visual and functional quality review.
+
+Maintain consistency between phases.
+
+Do not redesign previously completed sections without a specific reason.
+
+If implementation limits prevent completing every requirement in one generation, preserve completed work, prioritise the essential end-to-end workflows and document the remaining features in IMPLEMENTATION_STATUS.md.
+
+Never disguise unfinished functionality as completed functionality.
+
+Create a README.md explaining how to run the project, access demonstration accounts, test the platform, reset data and export the source code.
+
+Final output:
+
+A complete, aesthetically exceptional, creatively ambitious, professional, interactive, mobile-responsive and functionally connected Pocket Foyer website prototype.
+
+The experience should feel like a carefully crafted international digital product rather than an AI-generated collection of pages.
+
+Make it memorable.
+
+Make it intelligent.
+
+Make it beautiful.
+
+Make it genuinely usable.
+
+Make Pocket Foyer feel like the digital entrance to a world of possibilities.
+
+One link. A world of experiences.

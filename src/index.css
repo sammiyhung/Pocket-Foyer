@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+:root {
+  --pf-violet: #6842D9;
+  --pf-violet-deep: #39216F;
+  --pf-violet-light: #F0EBFF;
+  --pf-citron: #DDF44A;
+  --pf-citron-hover: #CEE635;
+  --pf-ink: #181522;
+  --pf-ink-soft: #433F50;
+  --pf-warm-white: #FCFBF7;
+  --pf-surface: #F3F1EE;
+  --pf-muted: #5C5768;
+  --pf-border: rgba(24, 21, 34, 0.11);
+  --pf-font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --pf-font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --pf-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --pf-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html, body {
+    font-family: var(--pf-font-sans);
+    background-color: var(--pf-warm-white);
+    color: var(--pf-ink);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    max-width: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--pf-font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--pf-font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--pf-violet);
+    outline-offset: 2px;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Architectural Foyer Frame & Surface Utilities */
+.foyer-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(24, 21, 34, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 21, 34, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.foyer-grid-fine {
+  background-image:
+    linear-gradient(to right, rgba(24, 21, 34, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 21, 34, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.foyer-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(252, 251, 247, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(252, 251, 247, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.foyer-vinyl-grooves {
+  background-image: repeating-radial-gradient(
+    circle at 80% 35%,
+    rgba(221, 244, 74, 0.045) 0px,
+    rgba(221, 244, 74, 0.045) 1px,
+    transparent 1px,
+    transparent 18px
+  );
+}
+
+.foyer-ambient-violet {
+  background-image:
+    radial-gradient(ellipse 65% 50% at 80% 10%, rgba(104, 66, 217, 0.12), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 12% 85%, rgba(221, 244, 74, 0.14), transparent 70%);
+}
+
+.foyer-ambient-dark {
+  background-image:
+    radial-gradient(ellipse 60% 55% at 85% 15%, rgba(104, 66, 217, 0.28), transparent 65%),
+    radial-gradient(ellipse 45% 40% at 15% 85%, rgba(221, 244, 74, 0.1), transparent 65%);
+}
+
+/* Subtle tactile hover lift within 200ms motion budget */
+.foyer-card-interactive {
+  transition:
+    transform 180ms var(--pf-ease-out),
+    border-color 180ms var(--pf-ease-out),
+    box-shadow 180ms var(--pf-ease-out);
+}
+.foyer-card-interactive:hover {
+  transform: translateY(-2px);
+}
+
+/* 3D card perspective helpers */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Editorial kinetic marquee */
+@keyframes foyer-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.animate-foyer-marquee {
+  animation: foyer-marquee 36s linear infinite;
+}
+.animate-foyer-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Template style isolation container */
+.microsite-isolation {
+  isolation: isolate;
+  contain: layout style;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.reduced-motion *, .reduced-motion *::before, .reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* Custom subtle scrollbars for dashboard sidebar & builder panels */
+.pf-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.pf-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.pf-scroll::-webkit-scrollbar-thumb {
+  background: rgba(24, 21, 34, 0.16);
+  border-radius: 3px;
+}
+.pf-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(104, 66, 217, 0.45);
+}

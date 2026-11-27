@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Foyer",
+  "description": "One link. A world of experiences. Transform important moments, launches, events, and stories into interactive shareable microsites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
