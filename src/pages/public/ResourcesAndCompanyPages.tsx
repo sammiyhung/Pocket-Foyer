@@ -27,30 +27,62 @@ export const AboutPage: React.FC = () => {
       </section>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 space-y-12">
-        <div className="grid grid-cols-1 sm:grid-cols-3 border border-[#181522]/15 bg-white divide-y sm:divide-y-0 sm:divide-x divide-[#181522]/12 rounded-xl overflow-hidden">
-          {[
-            {
-              num: '01',
-              title: 'Content-first creation',
-              body: 'Hosts should focus on names, dates, stories, and imagery—never struggling with responsive breakpoints or padding.',
-            },
-            {
-              num: '02',
-              title: 'Tactile web craft',
-              body: 'Each template carries restrained, purposeful interactions—envelope openings, angle rotators, audio previews, and scannable QR passes.',
-            },
-            {
-              num: '03',
-              title: 'Unified across cultures',
-              body: 'Designed for weddings in Lagos, product capsules in London, design forums in Nairobi, and intimate studio dinners anywhere.',
-            },
-          ].map((pillar) => (
-            <div key={pillar.title} className="p-6 sm:p-8">
-              <span className="font-mono-tabular text-xs font-semibold text-[#6842D9]">{pillar.num}</span>
-              <h2 className="font-display text-xl font-semibold mt-2">{pillar.title}</h2>
-              <p className="text-sm text-[#433F50] mt-2 leading-relaxed">{pillar.body}</p>
-            </div>
-          ))}
+        <div>
+          <div className="font-mono-tabular text-xs font-semibold uppercase tracking-[0.18em] text-[#6842D9] mb-4">
+            The Three Spatial Commitments
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 border border-[#181522]/15 bg-white divide-y sm:divide-y-0 sm:divide-x divide-[#181522]/12 rounded-xl overflow-hidden">
+            {[
+              {
+                num: '01',
+                title: 'Intentional Thresholds',
+                body: 'Guests never land in an unstructured feed or generic bio list. Every shared link greets them with clear occasion context, rhythm, and action.',
+              },
+              {
+                num: '02',
+                title: 'Constraint-Driven Craft',
+                body: 'Our formats pair curated typography with tactile motion—envelope creases, rotary scent inspection, vinyl sleeves, and crisp QR passes—without CSS bloat.',
+              },
+              {
+                num: '03',
+                title: 'Cross-City Fluency',
+                body: 'Engineered to load swiftly across WhatsApp previews, celebratory group chats, and table QR scans from Ikoyi and Osu to Hackney and Westlands.',
+              },
+            ].map((pillar) => (
+              <div key={pillar.title} className="p-6 sm:p-8">
+                <span className="font-mono-tabular text-xs font-semibold text-[#6842D9]">{pillar.num}</span>
+                <h2 className="font-display text-xl font-semibold mt-2">{pillar.title}</h2>
+                <p className="text-sm text-[#433F50] mt-2 leading-relaxed">{pillar.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="bg-white border border-[#181522]/15 rounded-xl overflow-hidden">
+          <div className="px-6 py-4 bg-[#F3F1EE]/60 border-b border-[#181522]/12 flex flex-wrap items-center justify-between gap-2">
+            <h2 className="font-display text-lg font-semibold text-[#181522]">Prototype Architecture Ledger</h2>
+            <span className="font-mono-tabular text-[11px] text-[#5C5768]">Three Cohesive Modes</span>
+          </div>
+          <div className="divide-y divide-[#181522]/10 text-sm">
+            {[
+              ['Guided 9-Step Studio', 'Schema-aware wizard adapting fields automatically to weddings, menus, drops, forums, and music releases.', '/create'],
+              ['Optional Pro Visual Builder', 'Section layer reordering, custom visibility toggles, draggable stickers, and responsive canvas previews.', '/builder'],
+              ['Local-First Demonstration Data', 'All drafts, RSVPs, QR check-ins, custom design briefs, and Admin operations sync inside your browser session.', '/dashboard'],
+            ].map(([name, desc, route]) => (
+              <div key={name} className="p-5 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="min-w-0">
+                  <div className="font-semibold text-[#181522]">{name}</div>
+                  <p className="text-xs text-[#433F50] mt-0.5 leading-relaxed">{desc}</p>
+                </div>
+                <Link
+                  to={route}
+                  className="text-xs font-semibold text-[#6842D9] hover:underline shrink-0 min-h-[36px] inline-flex items-center"
+                >
+                  Inspect Route →
+                </Link>
+              </div>
+            ))}
+          </div>
         </div>
 
         <div className="p-6 rounded-xl bg-[#F3F1EE] border border-[#181522]/12 text-xs text-[#5C5768]">
@@ -244,7 +276,7 @@ export const HelpCentrePage: React.FC = () => {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search help articles..."
-              className="w-full h-11 pl-10 pr-4 rounded-lg bg-white border border-[#181522]/15 text-sm"
+              className="w-full min-h-[44px] pl-10 pr-4 rounded-lg bg-white border border-[#181522]/15 text-base sm:text-sm"
             />
           </div>
           <div className="flex flex-nowrap sm:flex-wrap gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
@@ -253,7 +285,7 @@ export const HelpCentrePage: React.FC = () => {
                 key={c}
                 type="button"
                 onClick={() => setCat(c)}
-                className={`px-3.5 py-2 min-h-[40px] rounded-lg text-xs font-semibold border whitespace-nowrap shrink-0 ${
+                className={`px-3.5 py-2 min-h-[44px] rounded-lg text-xs font-semibold border whitespace-nowrap shrink-0 ${
                   cat === c ? 'bg-[#181522] text-[#DDF44A] border-[#181522]' : 'bg-white border-[#181522]/15'
                 }`}
               >
@@ -444,7 +476,7 @@ export const ContactPage: React.FC = () => {
                     type="text"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                    className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                   />
                 </div>
                 <div>
@@ -453,7 +485,7 @@ export const ContactPage: React.FC = () => {
                     type="email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                    className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                   />
                 </div>
               </div>
@@ -475,7 +507,7 @@ export const ContactPage: React.FC = () => {
                   type="text"
                   value={subject}
                   onChange={(e) => setSubject(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                  className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                 />
               </div>
               <div>
@@ -484,7 +516,7 @@ export const ContactPage: React.FC = () => {
                   rows={4}
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                  className="w-full min-w-0 px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                 />
               </div>
               {error && <p className="text-xs font-medium text-[#DC2626]">{error}</p>}

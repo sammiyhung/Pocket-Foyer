@@ -505,63 +505,9 @@ export const DashboardSettingsPage: React.FC = () => {
         </div>
       </form>
 
-      {/* Interface & Reduced Motion Preferences */}
-      <div className="bg-white rounded-xl border border-[#181522]/10 p-6 space-y-4">
-        <h2 className="font-display text-base font-semibold text-[#181522]">Workspace Preferences & Collaborators</h2>
-        <label className="flex items-center justify-between py-2 border-b border-[#181522]/10 text-sm cursor-pointer">
-          <div>
-            <span>Reduce Studio Motion</span>
-            <p className="text-xs text-[#5C5768]">Minimizes entrance transitions and animated reveals across previews</p>
-          </div>
-          <input
-            type="checkbox"
-            checked={reducedMotion}
-            onChange={(e) => {
-              setReducedMotion(e.target.checked);
-              pushToast('info', e.target.checked ? 'Reduced motion enabled' : 'Standard motion restored');
-            }}
-            className="w-4 h-4 accent-[#6842D9]"
-          />
-        </label>
-
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            if (!isValidEmail(inviteEmail)) {
-              pushToast('error', 'Enter a valid email address to invite');
-              return;
-            }
-            sendSimulatedEmail(inviteEmail.trim(), 'account_invitation', { name: currentUser.name });
-            setInviteEmail('');
-            setInboxOpen(true);
-            pushToast('success', 'Workspace invitation sent to Demo Email Inbox');
-          }}
-          className="pt-2 space-y-2"
-        >
-          <label className="block text-xs font-medium text-[#181522]">
-            Invite Collaborator (Demo Email Invitation Workflow)
-          </label>
-          <div className="flex flex-col sm:flex-row gap-2">
-            <input
-              type="email"
-              value={inviteEmail}
-              onChange={(e) => setInviteEmail(e.target.value)}
-              placeholder="collaborator@studio.com"
-              className="flex-1 min-w-0 px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
-            />
-            <button
-              type="submit"
-              className="min-h-[40px] px-4 py-2 rounded-lg border border-[#181522]/15 bg-white text-xs font-semibold hover:border-[#6842D9] shrink-0"
-            >
-              Send Invitation
-            </button>
-          </div>
-        </form>
-      </div>
-
-      {/* Notification Preferences */}
+      {/* Notification & Accessibility Preferences */}
       <div className="bg-white rounded-xl border border-[#181522]/10 p-6 space-y-3">
-        <h2 className="font-display text-base font-semibold text-[#181522]">Notification Preferences</h2>
+        <h2 className="font-display text-base font-semibold text-[#181522]">Notification & Motion Preferences</h2>
         {(
           [
             ['registrations', 'Guest RSVP & registration alerts'],
@@ -570,7 +516,7 @@ export const DashboardSettingsPage: React.FC = () => {
             ['productUpdates', 'New template releases'],
           ] as const
         ).map(([key, label]) => (
-          <label key={key} className="flex items-center justify-between py-2 border-b border-[#181522]/10 last:border-b-0 text-sm cursor-pointer">
+          <label key={key} className="flex items-center justify-between py-2 border-b border-[#181522]/10 text-sm cursor-pointer">
             <span>{label}</span>
             <input
               type="checkbox"
@@ -584,6 +530,56 @@ export const DashboardSettingsPage: React.FC = () => {
             />
           </label>
         ))}
+        <label className="flex items-center justify-between pt-2 text-sm cursor-pointer">
+          <div>
+            <span>Reduce motion & transitions</span>
+            <p className="text-xs text-[#5C5768]">Minimizes animated transitions across the studio and preview frames.</p>
+          </div>
+          <input
+            type="checkbox"
+            checked={reducedMotion}
+            onChange={(e) => setReducedMotion(e.target.checked)}
+            className="w-4 h-4 accent-[#6842D9]"
+          />
+        </label>
+      </div>
+
+      {/* Collaborator Invitation (Demo) */}
+      <div className="bg-white rounded-xl border border-[#181522]/10 p-5 sm:p-6 space-y-3">
+        <div>
+          <h2 className="font-display text-base font-semibold text-[#181522]">Invite Collaborator (Demo)</h2>
+          <p className="text-xs text-[#5C5768]">
+            Dispatch a demonstration workspace invitation email into the Demo Email Inbox.
+          </p>
+        </div>
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (!isValidEmail(inviteEmail)) {
+              pushToast('error', 'Enter a valid collaborator email address');
+              return;
+            }
+            sendSimulatedEmail(inviteEmail.trim(), 'account_invitation', { name: currentUser.name });
+            setInviteEmail('');
+            setInboxOpen(true);
+            pushToast('success', 'Invitation dispatched to Demo Inbox');
+          }}
+          className="flex flex-col sm:flex-row gap-2"
+        >
+          <input
+            type="email"
+            value={inviteEmail}
+            onChange={(e) => setInviteEmail(e.target.value)}
+            placeholder="teammate@studio.com"
+            className="flex-1 min-w-0 px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+          />
+          <button
+            type="submit"
+            className="min-h-[40px] px-4 py-2 rounded-lg bg-[#6842D9] text-white text-xs font-semibold shrink-0"
+          >
+            Send Invitation
+          </button>
+        </form>
       </div>
 
       {/* Reset Demo Data & Danger Zone */}
@@ -778,9 +774,13 @@ export const DashboardHelpPage: React.FC = () => {
                     type="button"
                     onClick={() => {
                       const val = (replies[tkt.id] || '').trim();
-                      if (!val) return;
+                      if (!val) {
+                        pushToast('error', 'Enter a reply message first');
+                        return;
+                      }
                       updateSupportTicket(tkt.id, {}, val, 'customer');
                       setReplies((prev) => ({ ...prev, [tkt.id]: '' }));
+                      pushToast('success', 'Reply added to ticket');
                     }}
                     className="w-full sm:w-auto min-h-[38px] px-3 py-1.5 rounded-lg bg-[#181522] text-white text-xs font-semibold inline-flex items-center justify-center gap-1 shrink-0"
                   >

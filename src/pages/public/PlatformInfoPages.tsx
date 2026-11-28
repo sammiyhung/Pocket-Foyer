@@ -45,13 +45,13 @@ export const HowItWorksPage: React.FC = () => {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl">
             <span className="font-mono-tabular text-xs font-semibold uppercase tracking-[0.2em] text-[#DDF44A]">
-              How It Works · Guided Architecture
+              How It Works · Anatomy of the 9-Step Pipeline
             </span>
             <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight mt-3 leading-[1.06]">
-              Designed so you never have to design from scratch.
+              From structured content brief to live link in four calm phases.
             </h1>
             <p className="text-base text-[#FCFBF7]/80 mt-4 leading-relaxed">
-              Traditional website builders force everyone to become a layout technician. Pocket Foyer flips the workflow: you bring what matters, and we compose the room.
+              Inside Pocket Foyer, your draft auto-recovers locally, adapts its schema to your occasion format, previews across phones and desktops, and outputs an instant QR gate pass.
             </p>
           </div>
         </div>
@@ -440,7 +440,7 @@ export const PricingPage: React.FC = () => {
             <button
               type="button"
               onClick={() => setBilling('monthly')}
-              className={`px-4 py-2 rounded-md text-xs font-semibold transition-colors ${
+              className={`px-4 py-2 min-h-[40px] rounded-md text-xs font-semibold transition-colors ${
                 billing === 'monthly' ? 'bg-white text-[#181522] shadow-sm' : 'text-[#5C5768]'
               }`}
             >
@@ -449,7 +449,7 @@ export const PricingPage: React.FC = () => {
             <button
               type="button"
               onClick={() => setBilling('annual')}
-              className={`px-4 py-2 rounded-md text-xs font-semibold transition-colors ${
+              className={`px-4 py-2 min-h-[40px] rounded-md text-xs font-semibold transition-colors ${
                 billing === 'annual' ? 'bg-white text-[#181522] shadow-sm' : 'text-[#5C5768]'
               }`}
             >
@@ -657,7 +657,7 @@ export const CustomDesignPage: React.FC = () => {
                       type="text"
                       value={name}
                       onChange={(e) => setName(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                      className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                     />
                   </div>
                   <div>
@@ -666,7 +666,7 @@ export const CustomDesignPage: React.FC = () => {
                       type="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                      className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                     />
                   </div>
                 </div>
@@ -679,7 +679,7 @@ export const CustomDesignPage: React.FC = () => {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+234 800 000 0000"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                      className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                     />
                   </div>
                   <CustomSelect
@@ -703,7 +703,7 @@ export const CustomDesignPage: React.FC = () => {
                     value={projectTitle}
                     onChange={(e) => setProjectTitle(e.target.value)}
                     placeholder="e.g. Atelier Nuru Autumn Collection Launch"
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                    className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                   />
                 </div>
 
@@ -714,7 +714,7 @@ export const CustomDesignPage: React.FC = () => {
                     value={description}
                     onChange={(e) => setDescription(e.target.value)}
                     placeholder="Describe the story, audience, and atmosphere you want visitors to feel..."
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-sm"
+                    className="w-full min-w-0 px-3.5 py-2.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                   />
                 </div>
 
@@ -740,13 +740,13 @@ export const CustomDesignPage: React.FC = () => {
                       { value: '$2,500+ (Illustrative)', label: '$2,500+' },
                     ]}
                   />
-                  <div>
+                  <div className="min-w-0">
                     <label className="block text-xs font-medium mb-1">Target Delivery *</label>
                     <input
                       type="date"
                       value={expectedDate}
                       onChange={(e) => setExpectedDate(e.target.value)}
-                      className="w-full h-[42px] px-3 rounded-lg border border-[#181522]/15 text-sm"
+                      className="w-full min-w-0 max-w-full box-border min-h-[44px] px-3 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                     />
                   </div>
                 </div>
@@ -759,7 +759,7 @@ export const CustomDesignPage: React.FC = () => {
                         key={f}
                         type="button"
                         onClick={() => toggleFunc(f)}
-                        className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+                        className={`px-3 py-2 min-h-[40px] rounded-lg text-xs font-medium border transition-colors ${
                           functionalities.includes(f)
                             ? 'bg-[#6842D9] text-white border-[#6842D9]'
                             : 'bg-[#F3F1EE] border-transparent text-[#181522]'

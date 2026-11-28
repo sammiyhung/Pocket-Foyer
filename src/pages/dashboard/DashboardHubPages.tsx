@@ -173,7 +173,7 @@ export const DashboardGuestsHubPage: React.FC = () => {
 };
 
 export const DashboardRegistrationsQrPage: React.FC = () => {
-  const { currentUser, state, validateQrCheckIn } = usePlatform();
+  const { currentUser, state, validateQrCheckIn, pushToast } = usePlatform();
   const userProjects = state.projects.filter((p) => p.ownerId === currentUser?.id);
   const [projectId, setProjectId] = useState(userProjects[0]?.id || '');
   const [token, setToken] = useState('');
@@ -212,7 +212,11 @@ export const DashboardRegistrationsQrPage: React.FC = () => {
             <form
               onSubmit={(e) => {
                 e.preventDefault();
-                if (!token.trim() || !projectId) return;
+                if (!token.trim()) {
+                  pushToast('error', 'Enter a QR pass token first');
+                  return;
+                }
+                if (!projectId) return;
                 setResult(validateQrCheckIn(projectId, token));
               }}
               className="flex flex-col sm:flex-row gap-2"
@@ -638,7 +642,7 @@ export const DashboardCustomDesignPage: React.FC = () => {
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="e.g. Autumn Capsule Interactive Lookbook"
-                className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+                className="w-full min-w-0 min-h-[44px] px-3.5 py-2 text-base sm:text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
               />
             </div>
             <div>
@@ -648,7 +652,7 @@ export const DashboardCustomDesignPage: React.FC = () => {
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="+234 800 000 0000"
-                className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+                className="w-full min-w-0 min-h-[44px] px-3.5 py-2 text-base sm:text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
               />
             </div>
           </div>
@@ -687,13 +691,13 @@ export const DashboardCustomDesignPage: React.FC = () => {
                 { value: 'Cinematic', label: 'Cinematic' },
               ]}
             />
-            <div>
+            <div className="min-w-0">
               <label className="block text-xs font-medium mb-1">Target Launch Date</label>
               <input
                 type="date"
                 value={deliveryDate}
                 onChange={(e) => setDeliveryDate(e.target.value)}
-                className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+                className="w-full min-w-0 max-w-full box-border min-h-[44px] px-3.5 py-2 text-base sm:text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
               />
             </div>
           </div>
@@ -729,7 +733,7 @@ export const DashboardCustomDesignPage: React.FC = () => {
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="Tell us about your story, key moments, and interactive mechanics you envision..."
-              className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+              className="w-full min-w-0 px-3.5 py-2 text-base sm:text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
             />
           </div>
           <div>

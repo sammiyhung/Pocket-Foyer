@@ -14,11 +14,13 @@ export const ExperienceLab: React.FC = () => {
 
   // Draggable object state inside bounded stage
   const dragStageRef = useRef<HTMLDivElement>(null);
+  const movedRef = useRef(false);
   const [dragPos, setDragPos] = useState({ x: 36, y: 24 });
   const [dragging, setDragging] = useState(false);
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!dragging || !dragStageRef.current) return;
+    movedRef.current = true;
     const rect = dragStageRef.current.getBoundingClientRect();
     const x = Math.max(8, Math.min(Math.max(8, rect.width - 96), e.clientX - rect.left - 44));
     const y = Math.max(8, Math.min(Math.max(8, rect.height - 48), e.clientY - rect.top - 22));
@@ -26,7 +28,7 @@ export const ExperienceLab: React.FC = () => {
   };
 
   const nudgeSticker = () => {
-    if (!dragStageRef.current) return;
+    if (movedRef.current || !dragStageRef.current) return;
     const rect = dragStageRef.current.getBoundingClientRect();
     const maxX = Math.max(16, rect.width - 96);
     const maxY = Math.max(12, rect.height - 48);
@@ -108,7 +110,7 @@ export const ExperienceLab: React.FC = () => {
             <button
               type="button"
               onClick={() => setEnvelopeOpen((v) => !v)}
-              className="w-full py-2.5 min-h-[40px] rounded-lg bg-[#DDF44A] text-[#181522] text-xs font-semibold hover:bg-[#CEE635] transition-colors"
+              className="w-full py-2.5 min-h-[44px] rounded-lg bg-[#DDF44A] text-[#181522] text-xs font-semibold hover:bg-[#CEE635] transition-colors"
             >
               {envelopeOpen ? 'Seal Envelope' : 'Break Seal & Open'}
             </button>
@@ -120,7 +122,7 @@ export const ExperienceLab: React.FC = () => {
               <span className="font-mono-tabular text-[11px]">02 · Product Perspective</span>
               <RotateCw className="w-4 h-4 text-[#DDF44A]" />
             </div>
-            <div className="my-3 h-32 rounded-lg overflow-hidden bg-[#181522] border border-white/15 relative">
+            <div className="my-3 h-36 rounded-lg overflow-hidden bg-[#181522] border border-white/15 relative">
               <img
                 src={IMG.fragrance}
                 alt="Rotatable fragrance bottle"
@@ -148,7 +150,7 @@ export const ExperienceLab: React.FC = () => {
                 value={productAngle}
                 aria-label="Rotate fragrance preview"
                 onChange={(e) => setProductAngle(Number(e.target.value))}
-                className="w-full accent-[#DDF44A] cursor-pointer"
+                className="w-full h-8 accent-[#DDF44A] cursor-pointer"
               />
             </div>
           </div>
@@ -159,7 +161,7 @@ export const ExperienceLab: React.FC = () => {
               <span className="font-mono-tabular text-[11px]">03 · Scratch Foil</span>
               <Sparkles className="w-4 h-4 text-[#DDF44A]" />
             </div>
-            <div className="my-4 relative h-32 rounded-lg bg-[#FCFBF7] text-[#181522] p-4 flex flex-col items-center justify-center text-center overflow-hidden border border-white/20">
+            <div className="my-4 relative h-36 rounded-lg bg-[#FCFBF7] text-[#181522] p-4 flex flex-col items-center justify-center text-center overflow-hidden border border-white/20">
               <div className="text-[11px] font-semibold text-[#6842D9] uppercase tracking-wider">
                 Surprise Unlocked
               </div>
@@ -168,13 +170,23 @@ export const ExperienceLab: React.FC = () => {
               </div>
               {!scratchFullyRevealed && (
                 <div
-                  className="absolute inset-0 grid grid-cols-3 grid-rows-3"
+                  className="absolute inset-0 grid grid-cols-3 grid-rows-3 touch-none select-none"
                   aria-label="Scratch off foil cells"
+                  onTouchMove={(e) => {
+                    const t = e.touches[0];
+                    if (!t) return;
+                    const el = document.elementFromPoint(t.clientX, t.clientY)?.closest('[data-scratch-idx]');
+                    const raw = el?.getAttribute('data-scratch-idx');
+                    if (raw !== null && raw !== undefined) {
+                      scratchTile(Number(raw));
+                    }
+                  }}
                 >
                   {scratchedTiles.map((cleared, idx) => (
                     <button
                       key={idx}
                       type="button"
+                      data-scratch-idx={idx}
                       onClick={() => scratchTile(idx)}
                       onMouseEnter={(e) => {
                         if (e.buttons === 1) scratchTile(idx);
@@ -187,8 +199,8 @@ export const ExperienceLab: React.FC = () => {
                       }`}
                     />
                   ))}
-                  <span className="pointer-events-none absolute inset-0 flex items-center justify-center text-[11px] font-semibold text-[#181522] bg-[#DDF44A]/80 px-2 py-0.5 w-fit h-fit m-auto rounded">
-                    Tap foil ({6 - scratchedCount} left)
+                  <span className="pointer-events-none absolute inset-0 flex items-center justify-center text-[11px] font-semibold text-[#181522] bg-[#DDF44A]/90 px-2.5 py-0.5 w-fit h-fit m-auto rounded">
+                    Tap or swipe ({6 - scratchedCount} left)
                   </span>
                 </div>
               )}
@@ -200,7 +212,7 @@ export const ExperienceLab: React.FC = () => {
                   scratchFullyRevealed ? Array(9).fill(false) : Array(9).fill(true)
                 )
               }
-              className="w-full py-2.5 min-h-[40px] rounded-lg border border-white/25 text-xs font-medium hover:bg-white/10 transition-colors"
+              className="w-full py-2.5 min-h-[44px] rounded-lg border border-white/25 text-xs font-medium hover:bg-white/10 transition-colors"
             >
               {scratchFullyRevealed ? 'Reset Foil Layer' : 'Reveal Immediately'}
             </button>
@@ -247,7 +259,7 @@ export const ExperienceLab: React.FC = () => {
             <button
               type="button"
               onClick={() => setPhotoFlipped((f) => !f)}
-              className="w-full py-2.5 min-h-[40px] rounded-lg border border-white/25 text-xs font-medium hover:bg-white/10 transition-colors"
+              className="w-full py-2.5 min-h-[44px] rounded-lg border border-white/25 text-xs font-medium hover:bg-white/10 transition-colors"
             >
               Flip Photograph
             </button>
@@ -259,7 +271,7 @@ export const ExperienceLab: React.FC = () => {
               <span className="font-mono-tabular text-[11px]">05 · Digital Zine</span>
               <BookOpen className="w-4 h-4 text-[#DDF44A]" />
             </div>
-            <div className="my-3 h-32 rounded-lg bg-[#FCFBF7] text-[#181522] p-4 flex flex-col justify-between relative overflow-hidden border border-white/20">
+            <div className="my-3 h-36 rounded-lg bg-[#FCFBF7] text-[#181522] p-4 flex flex-col justify-between relative overflow-hidden border border-white/20">
               {/* Architectural spine shadow */}
               <div className="pointer-events-none absolute inset-y-0 left-0 w-3 bg-gradient-to-r from-[#181522]/12 to-transparent" />
               <div className="text-[10px] font-mono-tabular text-[#6842D9] flex items-center justify-between pl-1">
@@ -277,14 +289,14 @@ export const ExperienceLab: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setZinePage((p) => (p - 1 + zinePages.length) % zinePages.length)}
-                className="flex-1 py-2.5 min-h-[40px] rounded-lg border border-white/25 text-xs flex items-center justify-center gap-1 hover:bg-white/10 transition-colors"
+                className="flex-1 py-2.5 min-h-[44px] rounded-lg border border-white/25 text-xs flex items-center justify-center gap-1 hover:bg-white/10 transition-colors"
               >
                 <ChevronLeft className="w-3.5 h-3.5" /> Prev
               </button>
               <button
                 type="button"
                 onClick={() => setZinePage((p) => (p + 1) % zinePages.length)}
-                className="flex-1 py-2.5 min-h-[40px] rounded-lg border border-white/25 text-xs flex items-center justify-center gap-1 hover:bg-white/10 transition-colors"
+                className="flex-1 py-2.5 min-h-[44px] rounded-lg border border-white/25 text-xs flex items-center justify-center gap-1 hover:bg-white/10 transition-colors"
               >
                 Next <ChevronRight className="w-3.5 h-3.5" />
               </button>
@@ -301,19 +313,36 @@ export const ExperienceLab: React.FC = () => {
               ref={dragStageRef}
               onPointerMove={handlePointerMove}
               onPointerUp={() => setDragging(false)}
+              onPointerCancel={() => setDragging(false)}
               onPointerLeave={() => setDragging(false)}
-              className="my-3 h-32 rounded-lg bg-[#181522] foyer-grid-dark border border-white/15 relative overflow-hidden touch-none select-none"
+              className="my-3 h-36 rounded-lg bg-[#181522] foyer-grid-dark border border-white/15 relative overflow-hidden touch-none select-none"
             >
               <ArchitecturalCornerMarks tone="light" />
-              <span className="absolute bottom-2 left-3 text-[10px] font-mono-tabular text-white/60">
+              <span className="absolute bottom-2 left-3 text-[10px] font-mono-tabular text-white/75">
                 X:{Math.round(dragPos.x)} Y:{Math.round(dragPos.y)}
               </span>
               <button
                 type="button"
-                onPointerDown={() => setDragging(true)}
+                onPointerDown={(e) => {
+                  movedRef.current = false;
+                  setDragging(true);
+                  try {
+                    e.currentTarget.setPointerCapture(e.pointerId);
+                  } catch {
+                    // ignore if unsupported
+                  }
+                }}
+                onPointerUp={(e) => {
+                  setDragging(false);
+                  try {
+                    e.currentTarget.releasePointerCapture(e.pointerId);
+                  } catch {
+                    // ignore
+                  }
+                }}
                 onClick={nudgeSticker}
                 style={{ transform: `translate(${dragPos.x}px, ${dragPos.y}px)` }}
-                className="px-3 py-1.5 min-h-[36px] rounded-md bg-[#DDF44A] text-[#181522] text-xs font-semibold shadow-lg cursor-grab active:cursor-grabbing"
+                className="px-3.5 py-2 min-h-[40px] rounded-md bg-[#DDF44A] text-[#181522] text-xs font-semibold shadow-lg cursor-grab active:cursor-grabbing"
               >
                 VIP Pass
               </button>
@@ -321,7 +350,7 @@ export const ExperienceLab: React.FC = () => {
             <button
               type="button"
               onClick={() => setDragPos({ x: 24, y: 20 })}
-              className="w-full py-2.5 min-h-[40px] rounded-lg border border-white/25 text-xs font-medium hover:bg-white/10 transition-colors"
+              className="w-full py-2.5 min-h-[44px] rounded-lg border border-white/25 text-xs font-medium hover:bg-white/10 transition-colors"
             >
               Reset Coordinates
             </button>
@@ -333,7 +362,7 @@ export const ExperienceLab: React.FC = () => {
               <span className="font-mono-tabular text-[11px]">07 · Split Aperture</span>
               <Gift className="w-4 h-4 text-[#DDF44A]" />
             </div>
-            <div className="my-3 h-32 rounded-lg bg-[#181522] border border-white/20 flex items-center justify-center p-4 text-center relative overflow-hidden">
+            <div className="my-3 h-36 rounded-lg bg-[#181522] border border-white/20 flex items-center justify-center p-4 text-center relative overflow-hidden">
               <div className="relative z-0">
                 <div className="text-[10px] font-mono-tabular uppercase tracking-[0.18em] text-[#DDF44A]">
                   Private Release Code
@@ -348,7 +377,7 @@ export const ExperienceLab: React.FC = () => {
                   surpriseOpen ? '-translate-x-full' : 'translate-x-0'
                 }`}
               >
-                <span className="text-[10px] font-mono-tabular text-white/80">LOCK</span>
+                <span className="text-[10px] font-mono-tabular text-white/85">LOCK</span>
               </div>
               <div
                 className={`absolute inset-y-0 right-0 w-1/2 bg-[#39216F] border-l border-white/20 transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] flex items-center justify-start pl-2 ${
@@ -361,7 +390,7 @@ export const ExperienceLab: React.FC = () => {
             <button
               type="button"
               onClick={() => setSurpriseOpen((s) => !s)}
-              className="w-full py-2.5 min-h-[40px] rounded-lg bg-[#6842D9] text-white text-xs font-semibold hover:bg-[#5633C4] transition-colors"
+              className="w-full py-2.5 min-h-[44px] rounded-lg bg-[#6842D9] text-white text-xs font-semibold hover:bg-[#5633C4] transition-colors"
             >
               {surpriseOpen ? 'Close Aperture' : 'Part Doors'}
             </button>
@@ -378,7 +407,7 @@ export const ExperienceLab: React.FC = () => {
               onClick={() => setKineticActive((k) => !k)}
               onMouseEnter={() => setKineticActive(true)}
               onMouseLeave={() => setKineticActive(false)}
-              className="my-3 h-32 rounded-lg bg-[#FCFBF7] text-[#181522] p-4 flex items-center justify-center overflow-hidden relative border border-white/20"
+              className="my-3 h-36 rounded-lg bg-[#FCFBF7] text-[#181522] p-4 flex items-center justify-center overflow-hidden relative border border-white/20"
             >
               <span
                 className="font-display text-2xl font-semibold transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] relative z-10"
@@ -406,7 +435,7 @@ export const ExperienceLab: React.FC = () => {
             <button
               type="button"
               onClick={() => setKineticActive((k) => !k)}
-              className="w-full py-2.5 min-h-[40px] rounded-lg border border-white/25 text-xs font-medium hover:bg-white/10 transition-colors"
+              className="w-full py-2.5 min-h-[44px] rounded-lg border border-white/25 text-xs font-medium hover:bg-white/10 transition-colors"
             >
               {kineticActive ? 'Settle Type' : 'Animate Type'}
             </button>

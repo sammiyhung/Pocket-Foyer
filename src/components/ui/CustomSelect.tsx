@@ -33,7 +33,7 @@ export const CustomSelect: React.FC<CustomSelectProps> = ({
   const selected = options.find((o) => o.value === value);
 
   useEffect(() => {
-    const handleOutside = (e: MouseEvent) => {
+    const handleOutside = (e: PointerEvent) => {
       if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
         setOpen(false);
       }
@@ -41,16 +41,16 @@ export const CustomSelect: React.FC<CustomSelectProps> = ({
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpen(false);
     };
-    document.addEventListener('mousedown', handleOutside);
+    document.addEventListener('pointerdown', handleOutside);
     document.addEventListener('keydown', handleKey);
     return () => {
-      document.removeEventListener('mousedown', handleOutside);
+      document.removeEventListener('pointerdown', handleOutside);
       document.removeEventListener('keydown', handleKey);
     };
   }, []);
 
   return (
-    <div ref={containerRef} className={`relative ${className}`}>
+    <div ref={containerRef} className={`relative min-w-0 ${className}`}>
       {label && (
         <label htmlFor={id} className="block text-xs font-medium text-[#181522] mb-1.5">
           {label}
@@ -63,7 +63,7 @@ export const CustomSelect: React.FC<CustomSelectProps> = ({
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => !disabled && setOpen((prev) => !prev)}
-        className={`w-full min-h-[42px] px-3.5 py-2 rounded-lg border text-left text-sm flex items-center justify-between gap-2 transition-colors ${
+        className={`w-full min-h-[44px] sm:min-h-[42px] px-3.5 py-2 rounded-lg border text-left text-base sm:text-sm flex items-center justify-between gap-2 transition-colors ${
           disabled
             ? 'bg-[#F3F1EE] text-[#5C5768] border-[#181522]/10 cursor-not-allowed'
             : open
@@ -82,7 +82,7 @@ export const CustomSelect: React.FC<CustomSelectProps> = ({
       {open && (
         <ul
           role="listbox"
-          className="absolute z-40 mt-1.5 w-full max-h-64 overflow-y-auto pf-scroll bg-white border border-[#181522]/15 rounded-xl shadow-lg py-1.5"
+          className="absolute z-40 mt-1.5 w-full max-w-full max-h-64 overflow-y-auto pf-scroll bg-white border border-[#181522]/15 rounded-xl shadow-lg py-1.5"
         >
           {options.map((opt) => {
             const active = opt.value === value;
@@ -96,7 +96,7 @@ export const CustomSelect: React.FC<CustomSelectProps> = ({
                     onChange(opt.value);
                     setOpen(false);
                   }}
-                  className={`w-full px-3.5 py-2 text-left text-sm flex items-center justify-between gap-3 transition-colors ${
+                  className={`w-full min-h-[44px] sm:min-h-[38px] px-3.5 py-2.5 sm:py-2 text-left text-sm flex items-center justify-between gap-3 transition-colors ${
                     active
                       ? 'bg-[#F0EBFF] text-[#39216F] font-medium'
                       : 'text-[#181522] hover:bg-[#F3F1EE]'

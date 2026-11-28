@@ -494,7 +494,7 @@ export const CreateExperiencePage: React.FC = () => {
   return (
     <div className="min-h-[100dvh] bg-[#F5F3EF] foyer-grid-fine text-[#181522] flex flex-col">
       {/* Top Studio Header */}
-      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-[#181522]/12 px-3 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
+      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-[#181522]/12 px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-4">
         <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <button
             type="button"
@@ -751,7 +751,7 @@ export const CreateExperiencePage: React.FC = () => {
                           setContent((prev) => ({ ...prev, [field.key]: e.target.value }))
                         }
                         placeholder={field.placeholder}
-                        className="w-full px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-sm bg-[#FCFBF7]"
+                        className="w-full min-w-0 px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-base sm:text-sm bg-[#FCFBF7]"
                       />
                     ) : (
                       <input
@@ -761,7 +761,7 @@ export const CreateExperiencePage: React.FC = () => {
                           setContent((prev) => ({ ...prev, [field.key]: e.target.value }))
                         }
                         placeholder={field.placeholder}
-                        className="w-full px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-sm bg-[#FCFBF7]"
+                        className="w-full min-w-0 max-w-full box-border min-h-[44px] px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-base sm:text-sm bg-[#FCFBF7]"
                       />
                     )}
                   </div>
@@ -847,12 +847,12 @@ export const CreateExperiencePage: React.FC = () => {
                           {Math.round(item.sizeBytes / 1024)} KB
                         </div>
                       </div>
-                      <div className="flex items-center gap-1 shrink-0">
+                      <div className="flex flex-wrap items-center gap-1.5 shrink-0">
                         <label
                           title="Replace file"
-                          className="w-8 h-8 rounded-lg border border-[#181522]/15 flex items-center justify-center cursor-pointer hover:bg-white"
+                          className="w-10 h-10 rounded-lg border border-[#181522]/15 flex items-center justify-center cursor-pointer hover:bg-white"
                         >
-                          <Upload className="w-3.5 h-3.5" />
+                          <Upload className="w-4 h-4" />
                           <input
                             type="file"
                             accept="image/*,audio/*,video/*"
@@ -865,26 +865,26 @@ export const CreateExperiencePage: React.FC = () => {
                           onClick={() => moveMedia(idx, -1)}
                           disabled={idx === 0}
                           aria-label="Move earlier"
-                          className="w-8 h-8 rounded-lg border border-[#181522]/15 flex items-center justify-center disabled:opacity-30"
+                          className="w-10 h-10 rounded-lg border border-[#181522]/15 flex items-center justify-center disabled:opacity-30"
                         >
-                          <ArrowUp className="w-3.5 h-3.5" />
+                          <ArrowUp className="w-4 h-4" />
                         </button>
                         <button
                           type="button"
                           onClick={() => moveMedia(idx, 1)}
                           disabled={idx === media.length - 1}
                           aria-label="Move later"
-                          className="w-8 h-8 rounded-lg border border-[#181522]/15 flex items-center justify-center disabled:opacity-30"
+                          className="w-10 h-10 rounded-lg border border-[#181522]/15 flex items-center justify-center disabled:opacity-30"
                         >
-                          <ArrowDown className="w-3.5 h-3.5" />
+                          <ArrowDown className="w-4 h-4" />
                         </button>
                         <button
                           type="button"
                           onClick={() => setMedia((prev) => prev.filter((m) => m.id !== item.id))}
                           aria-label="Remove media"
-                          className="w-8 h-8 rounded-lg border border-red-200 text-[#DC2626] flex items-center justify-center"
+                          className="w-10 h-10 rounded-lg border border-red-200 text-[#DC2626] flex items-center justify-center"
                         >
-                          <Trash2 className="w-3.5 h-3.5" />
+                          <Trash2 className="w-4 h-4" />
                         </button>
                       </div>
                     </div>
@@ -1056,7 +1056,7 @@ export const CreateExperiencePage: React.FC = () => {
                       { value: 'enquiry', label: 'Booking / Contact Enquiry' },
                     ]}
                   />
-                  <div>
+                  <div className="min-w-0">
                     <label className="block text-xs font-medium mb-1">Attendance Limit (optional)</label>
                     <input
                       type="number"
@@ -1064,16 +1064,16 @@ export const CreateExperiencePage: React.FC = () => {
                       value={capacityLimit}
                       onChange={(e) => setCapacityLimit(e.target.value)}
                       placeholder="e.g. 150"
-                      className="w-full h-[42px] px-3.5 rounded-lg border border-[#181522]/15 text-sm"
+                      className="w-full min-w-0 max-w-full box-border min-h-[44px] px-3.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                     />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <label className="block text-xs font-medium mb-1">Registration Deadline</label>
                     <input
                       type="date"
                       value={regDeadline}
                       onChange={(e) => setRegDeadline(e.target.value)}
-                      className="w-full h-[42px] px-3.5 rounded-lg border border-[#181522]/15 text-sm"
+                      className="w-full min-w-0 max-w-full box-border min-h-[44px] px-3.5 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                     />
                   </div>
                 </div>
@@ -1094,7 +1094,7 @@ export const CreateExperiencePage: React.FC = () => {
                     type="text"
                     value={confirmMessage}
                     onChange={(e) => setConfirmMessage(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-sm"
+                    className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-base sm:text-sm"
                   />
                 </div>
 
@@ -1102,7 +1102,7 @@ export const CreateExperiencePage: React.FC = () => {
                   <div className="text-xs font-semibold text-[#181522]">Custom Questions</div>
                   {customQuestions.map((q) => (
                     <div key={q.id} className="flex items-center justify-between gap-3 p-3 rounded-xl bg-[#F3F1EE] text-xs">
-                      <div>
+                      <div className="min-w-0">
                         <span className="font-semibold text-[#181522]">{q.label}</span>
                         <span className="text-[#5C5768] ml-2">
                           ({q.type.replace('_', ' ')}
@@ -1113,7 +1113,7 @@ export const CreateExperiencePage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => setCustomQuestions((prev) => prev.filter((x) => x.id !== q.id))}
-                        className="text-[#DC2626] font-semibold shrink-0"
+                        className="min-h-[36px] px-2.5 text-[#DC2626] font-semibold shrink-0"
                       >
                         Remove
                       </button>
@@ -1227,7 +1227,7 @@ export const CreateExperiencePage: React.FC = () => {
                       key={vp.id}
                       type="button"
                       onClick={() => setPreviewViewport(vp.id)}
-                      className={`px-3 py-1.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 ${
+                      className={`px-3 py-2 min-h-[40px] rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 ${
                         previewViewport === vp.id ? 'bg-[#181522] text-[#DDF44A]' : 'bg-[#F3F1EE]'
                       }`}
                     >
@@ -1240,13 +1240,13 @@ export const CreateExperiencePage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setRestartKey((k) => k + 1)}
-                className="px-3.5 py-1.5 rounded-lg border border-[#181522]/15 text-xs font-semibold inline-flex items-center gap-1.5"
+                className="px-3.5 py-2 min-h-[40px] rounded-lg border border-[#181522]/15 text-xs font-semibold inline-flex items-center gap-1.5"
               >
                 <RotateCcw className="w-3.5 h-3.5" /> Restart Opening Sequence
               </button>
             </div>
 
-            <div className="bg-[#181522] foyer-ambient-dark foyer-grid-dark rounded-2xl p-4 sm:p-8 relative border border-white/10">
+            <div className="bg-[#181522] foyer-ambient-dark foyer-grid-dark rounded-2xl p-4 sm:p-8 relative border border-white/10 overflow-x-hidden">
               <ArchitecturalCornerMarks tone="light" />
               <div className="flex items-center justify-between text-[11px] font-mono-tabular text-[#FCFBF7]/70 mb-4 relative z-10">
                 <span>LIVE FOYER STAGE · {previewViewport.toUpperCase()}</span>
@@ -1306,21 +1306,21 @@ export const CreateExperiencePage: React.FC = () => {
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="e.g. Chidi & Sade Glasshouse Wedding"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-sm"
+                className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-base sm:text-sm"
               />
             </div>
 
             <div>
               <label className="block text-xs font-medium mb-1">Unique URL Slug *</label>
               <div className="flex items-center rounded-xl border border-[#181522]/15 overflow-hidden bg-[#FCFBF7]">
-                <span className="px-3 text-xs font-mono-tabular text-[#5C5768] bg-[#F3F1EE] h-[42px] flex items-center border-r border-[#181522]/10 shrink-0">
+                <span className="px-3 text-xs font-mono-tabular text-[#5C5768] bg-[#F3F1EE] h-[44px] flex items-center border-r border-[#181522]/10 shrink-0">
                   /m/
                 </span>
                 <input
                   type="text"
                   value={slug}
                   onChange={(e) => setSlug(slugifyText(e.target.value))}
-                  className="flex-1 min-w-0 px-3.5 h-[42px] text-sm font-mono-tabular bg-transparent"
+                  className="flex-1 min-w-0 px-3.5 h-[44px] text-base sm:text-sm font-mono-tabular bg-transparent"
                 />
               </div>
               {slug && (
@@ -1344,7 +1344,7 @@ export const CreateExperiencePage: React.FC = () => {
                   value={socialTitle}
                   onChange={(e) => setSocialTitle(e.target.value)}
                   placeholder={title || template.name}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-sm"
+                  className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-xl border border-[#181522]/15 text-base sm:text-sm"
                 />
               </div>
               <CustomSelect
@@ -1495,7 +1495,7 @@ export const CreateExperiencePage: React.FC = () => {
 
       {/* Bottom Wizard Navigation */}
       {step < 8 && (
-        <footer className="sticky bottom-0 z-30 bg-white border-t border-[#181522]/10 px-4 sm:px-6 py-3">
+        <footer className="sticky bottom-0 z-30 bg-white border-t border-[#181522]/10 px-4 sm:px-6 py-2.5 sm:py-3">
           <div className="max-w-6xl mx-auto flex items-center justify-between gap-3">
             <button
               type="button"

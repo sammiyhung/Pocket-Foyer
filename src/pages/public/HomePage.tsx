@@ -158,34 +158,34 @@ const WORKFLOW_STEPS = [
   {
     num: '01',
     title: 'Choose an experience',
-    desc: 'Browse purpose-crafted interactive microsites for celebrations, launches, releases, or studios. Every layout is already thoughtfully composed.',
-    previewTitle: 'Select "Solstice Edition"',
-    previewMeta: 'Products & Promotions · Pro',
-    previewImg: IMG.fragrance,
+    desc: 'Pick a purpose-built architectural room tailored to weddings, tastings, product drops, forums, or releases—already balanced for mobile and desktop.',
+    previewTitle: 'Select "Hearth Tasting"',
+    previewMeta: 'Business & Brands · Free',
+    previewImg: IMG.bistro,
   },
   {
     num: '02',
     title: 'Add your details',
-    desc: 'Type your title, dates, story, and upload your photos or audio through a guided content form—no design or coding knowledge required.',
-    previewTitle: 'Structured Content Ready',
-    previewMeta: 'Title, launch date & notes filled',
+    desc: 'Enter your host name, tasting courses, dates, and atmosphere photography inside a guided format brief crafted around your occasion.',
+    previewTitle: 'Autumn Menu Structured',
+    previewMeta: '4 courses, seating dates & notes filled',
     previewImg: IMG.ceramic,
   },
   {
     num: '03',
     title: 'Make it yours',
-    desc: 'Pick a curated colour palette, toggle optional sections like countdowns or RSVP forms, and optionally refine in the Pro Builder.',
-    previewTitle: 'Theme & RSVP Configured',
-    previewMeta: 'Waitlist & QR pass enabled',
-    previewImg: IMG.fashion,
+    desc: 'Choose a curated colour palette, toggle optional seating countdowns or table reservation forms, and optionally adjust order in the Pro Builder.',
+    previewTitle: 'Theme & Table Reservations Ready',
+    previewMeta: 'Dietary questions & QR table card active',
+    previewImg: IMG.property,
   },
   {
     num: '04',
     title: 'Publish and share',
-    desc: 'Generate a unique shareable link and QR code immediately. Visitors open your world in any browser without creating an account.',
-    previewTitle: 'Live at /m/maison-kora-solstice',
-    previewMeta: 'Ready for WhatsApp, email & QR',
-    previewImg: IMG.summit,
+    desc: 'Generate a unique shareable link and printable QR badge immediately. Diners and guests open your foyer in any browser without signing up.',
+    previewTitle: 'Live at /templates/hearth-tasting/preview',
+    previewMeta: 'Ready for WhatsApp, email & tabletop QR',
+    previewImg: IMG.birthday,
   },
 ];
 
@@ -224,7 +224,7 @@ export const HomePage: React.FC = () => {
   const homeFaqs = state.faqs.filter((f) => f.featuredOnHome).slice(0, 8);
 
   const copyShareUrl = () => {
-    const url = `${window.location.origin}/m/maison-kora-solstice`;
+    const url = `${window.location.origin}/m/lagos-design-forum`;
     navigator.clipboard?.writeText(url).catch(() => {});
     setCopiedDemoLink(true);
     pushToast('success', 'Demonstration link copied', url);
@@ -263,7 +263,7 @@ export const HomePage: React.FC = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-[#433F50] max-w-xl leading-relaxed">
-                Turn important occasions, product launches, music releases, and studio showcases into interactive, shareable microsites—without coding, dragging boxes, or design guesswork.
+                Move from a simple brief to a living digital entrance for weddings, launches, listening rooms, and studios—complete with tactile reveals, guest RSVPs, and QR passes.
               </p>
 
               <div className="pt-1 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
@@ -361,8 +361,8 @@ export const HomePage: React.FC = () => {
                     </AnimatePresence>
                   </div>
 
-                  {/* Stacked Miniature Sibling Windows */}
-                  <div className="col-span-12 sm:col-span-5 flex flex-col gap-2.5 sm:gap-3">
+                  {/* Stacked Miniature Sibling Windows (horizontal swipe strip on small screens, stacked rail on sm+) */}
+                  <div className="col-span-12 sm:col-span-5 grid grid-flow-col auto-cols-[75%] overflow-x-auto no-scrollbar pb-1 sm:pb-0 sm:flex sm:flex-col gap-2.5 sm:gap-3">
                     {HERO_MICROSITES.filter((_, idx) => idx !== activeHeroIdx)
                       .slice(0, 3)
                       .map((mini) => {
@@ -372,7 +372,7 @@ export const HomePage: React.FC = () => {
                             key={mini.id}
                             type="button"
                             onClick={() => setActiveHeroIdx(realIdx)}
-                            className="flex-1 text-left p-2.5 rounded-lg bg-[#231D34] border border-white/12 hover:border-[#DDF44A] transition-all flex items-center gap-3 group min-w-0"
+                            className="sm:flex-1 text-left p-2.5 min-h-[56px] rounded-lg bg-[#231D34] border border-white/12 hover:border-[#DDF44A] transition-all flex items-center gap-3 group min-w-0"
                           >
                             <div className="w-12 h-14 rounded overflow-hidden shrink-0 border border-white/15">
                               <SafeImage src={mini.image} alt={mini.title} />
@@ -384,7 +384,7 @@ export const HomePage: React.FC = () => {
                               <div className="font-display text-sm font-medium text-white truncate group-hover:text-[#DDF44A] transition-colors">
                                 {mini.title}
                               </div>
-                              <div className="text-[11px] text-white/60 truncate">{mini.meta}</div>
+                              <div className="text-[11px] text-white/75 truncate">{mini.meta}</div>
                             </div>
                           </button>
                         );
@@ -438,8 +438,8 @@ export const HomePage: React.FC = () => {
                   },
                   {
                     num: '02',
-                    title: 'Zero layout wrestling',
-                    body: 'You focus on your words, schedule, imagery, and guests. Pocket Foyer handles spacing, motion, and mobile polish.',
+                    title: 'Architecture before decoration',
+                    body: 'You bring the story, schedule, imagery, and guest list. Pocket Foyer composes typographic pacing, interactive motion, and mobile polish.',
                   },
                   {
                     num: '03',
@@ -616,9 +616,9 @@ export const HomePage: React.FC = () => {
                         alt={tpl.name}
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                       />
-                      <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-[#181522]/75 via-[#181522]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between text-xs text-white">
+                      <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-[#181522]/85 via-[#181522]/25 to-transparent opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between text-xs text-white">
                         <span className="font-mono-tabular text-[11px]">{tpl.style}</span>
-                        <Link to={`/templates/${tpl.slug}`} className="font-semibold text-[#DDF44A]">
+                        <Link to={`/templates/${tpl.slug}`} className="font-semibold text-[#DDF44A] min-h-[32px] inline-flex items-center">
                           Inspect Structure →
                         </Link>
                       </div>
@@ -646,7 +646,7 @@ export const HomePage: React.FC = () => {
                   <div className="px-5 pb-5 flex items-center justify-between gap-2">
                     <Link
                       to={`/templates/${tpl.slug}/preview`}
-                      className="flex-1 py-2.5 min-h-[40px] inline-flex items-center justify-center rounded-lg bg-[#F3F1EE] text-[#181522] text-xs font-semibold text-center hover:bg-[#181522] hover:text-white transition-colors"
+                      className="flex-1 py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-lg bg-[#F3F1EE] text-[#181522] text-xs font-semibold text-center hover:bg-[#181522] hover:text-white transition-colors"
                     >
                       Live Preview
                     </Link>
@@ -654,7 +654,7 @@ export const HomePage: React.FC = () => {
                       type="button"
                       onClick={() => toggleSaveTemplate(tpl.id)}
                       aria-label={saved ? `Unsave ${tpl.name}` : `Save ${tpl.name}`}
-                      className={`w-10 h-10 rounded-lg border flex items-center justify-center transition-colors shrink-0 ${
+                      className={`w-11 h-11 rounded-lg border flex items-center justify-center transition-colors shrink-0 ${
                         saved
                           ? 'bg-[#6842D9] text-white border-[#6842D9]'
                           : 'border-[#181522]/15 text-[#181522] hover:border-[#6842D9]'
@@ -724,7 +724,7 @@ export const HomePage: React.FC = () => {
               <ArchitecturalCornerMarks tone="light" />
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#DDF44A] mb-4 relative z-10">
                 <span className="font-mono-tabular">Step {WORKFLOW_STEPS[activeHowStep].num} Preview</span>
-                <span className="font-mono-tabular text-[#FCFBF7]/75">No code · No blank canvas</span>
+                <span className="font-mono-tabular text-[#FCFBF7]/75">Format-aware schema</span>
               </div>
               <div className="aspect-[16/10] rounded-lg overflow-hidden border border-white/15 mb-5 relative z-10">
                 <SafeImage
@@ -852,12 +852,12 @@ export const HomePage: React.FC = () => {
 
               <div className="p-3 rounded-lg bg-[#F3F1EE] border border-[#181522]/12 flex items-center justify-between gap-2 min-w-0">
                 <span className="font-mono-tabular text-xs text-[#181522] truncate min-w-0 flex-1">
-                  {window.location.origin}/m/maison-kora-solstice
+                  {window.location.origin}/m/lagos-design-forum
                 </span>
                 <button
                   type="button"
                   onClick={copyShareUrl}
-                  className="px-3.5 py-2 min-h-[36px] rounded-md bg-[#181522] text-white text-xs font-semibold inline-flex items-center gap-1.5 shrink-0 hover:bg-[#39216F] transition-colors"
+                  className="px-3.5 py-2 min-h-[40px] rounded-md bg-[#181522] text-white text-xs font-semibold inline-flex items-center gap-1.5 shrink-0 hover:bg-[#39216F] transition-colors"
                 >
                   {copiedDemoLink ? <Check className="w-3.5 h-3.5 text-[#DDF44A]" /> : <Copy className="w-3.5 h-3.5" />}
                   <span>{copiedDemoLink ? 'Copied' : 'Copy'}</span>
@@ -865,45 +865,125 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-7">
-              <div className="rounded-xl bg-[#181522] foyer-grid-dark text-[#FCFBF7] p-6 sm:p-10 border border-[#181522] min-h-[320px] flex items-center justify-center relative">
+            <div className="lg:col-span-7 min-w-0">
+              <div className="rounded-xl bg-[#181522] foyer-grid-dark text-[#FCFBF7] p-5 sm:p-10 border border-[#181522] min-h-[340px] flex items-center justify-center relative">
                 <ArchitecturalCornerMarks tone="light" />
                 {shareContext === 'qr' ? (
-                  <div className="bg-white text-[#181522] p-6 rounded-xl flex flex-col sm:flex-row items-center gap-6 relative z-10">
-                    <QRCodeSVG value={`${window.location.origin}/m/maison-kora-solstice`} size={136} />
-                    <div>
-                      <div className="text-xs font-semibold text-[#6842D9] uppercase">Print & Table QR</div>
-                      <h3 className="font-display text-xl font-semibold mt-1">Solstice Extrait Drop</h3>
-                      <p className="text-xs text-[#5C5768] mt-1 max-w-xs">
-                        Scan with any phone camera to open the microsite immediately in mobile Safari or Chrome.
+                  <div className="bg-white text-[#181522] p-5 sm:p-6 rounded-xl flex flex-col sm:flex-row items-center gap-6 relative z-10 max-w-lg w-full">
+                    <div className="p-3 rounded-lg bg-[#FCFBF7] border border-[#181522]/12 shrink-0">
+                      <QRCodeSVG value={`${window.location.origin}/m/lagos-design-forum`} size={132} />
+                    </div>
+                    <div className="text-center sm:text-left">
+                      <div className="text-xs font-semibold text-[#6842D9] uppercase">Lanyard & Tabletop QR</div>
+                      <h3 className="font-display text-xl font-semibold mt-1">Designing Futures Forum</h3>
+                      <p className="text-xs text-[#5C5768] mt-1">
+                        Scan with any phone camera at registration or venue doors to open the forum schedule and express badge.
                       </p>
                       <Link
-                        to="/m/maison-kora-solstice"
-                        className="mt-3 inline-block text-xs font-semibold text-[#6842D9] hover:underline"
+                        to="/m/lagos-design-forum"
+                        className="mt-3 inline-flex items-center min-h-[36px] text-xs font-semibold text-[#6842D9] hover:underline"
                       >
                         Open live demonstration route →
                       </Link>
                     </div>
                   </div>
-                ) : (
+                ) : shareContext === 'whatsapp' ? (
+                  <div className="w-full max-w-md rounded-xl bg-[#EFEAE2] text-[#181522] p-4 sm:p-5 border border-white/15 shadow-xl relative z-10 space-y-2.5">
+                    <div className="flex items-center justify-between text-[11px] text-[#5C5768] pb-1.5 border-b border-black/10">
+                      <span className="font-semibold text-[#181522]">Design Circle Group Chat</span>
+                      <span>10:42 AM</span>
+                    </div>
+                    <div className="ml-auto max-w-[92%] rounded-xl rounded-tr-none bg-[#D9FDD3] p-2.5 shadow-sm space-y-2">
+                      <div className="rounded-lg bg-white/85 overflow-hidden border border-black/8">
+                        <div className="aspect-[16/8]">
+                          <SafeImage src={IMG.summit} alt="Designing Futures Forum" />
+                        </div>
+                        <div className="p-2.5">
+                          <div className="font-display text-sm font-semibold">Designing Futures Forum 2027</div>
+                          <div className="text-[11px] text-[#5C5768] line-clamp-1">Victoria Island · Tracks, speaker lineup & QR pass</div>
+                          <div className="text-[10px] font-mono-tabular text-[#6842D9] mt-0.5">pocketfoyer.demo/m/lagos-design-forum</div>
+                        </div>
+                      </div>
+                      <p className="text-xs text-[#181522] px-1">
+                        Here is the schedule and pass link for Saturday—no login needed, just claim your seat!
+                      </p>
+                    </div>
+                  </div>
+                ) : shareContext === 'social' ? (
                   <div className="w-full max-w-md rounded-xl bg-white text-[#181522] overflow-hidden border border-white/15 shadow-xl relative z-10">
-                    <div className="px-4 py-2.5 bg-[#F3F1EE] text-[11px] font-medium text-[#5C5768] flex justify-between">
-                      <span className="capitalize">{shareContext} Preview</span>
-                      <span>No sign-in needed for guests</span>
+                    <div className="px-4 py-3 flex items-center justify-between border-b border-[#181522]/10">
+                      <div className="flex items-center gap-2.5">
+                        <div className="w-7 h-7 rounded-full overflow-hidden border border-[#181522]/15">
+                          <SafeImage src={IMG.avatar} alt="Forum Curator" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-semibold leading-none">Lagos Design Collective</div>
+                          <div className="text-[10px] text-[#5C5768]">Link in Bio Dispatch</div>
+                        </div>
+                      </div>
+                      <span className="text-[10px] font-mono-tabular px-2 py-0.5 rounded bg-[#F0EBFF] text-[#6842D9]">OG Card</span>
                     </div>
                     <div className="aspect-[16/9]">
-                      <SafeImage src={IMG.fragrance} alt="Solstice Drop Preview" />
+                      <SafeImage src={IMG.summit} alt="Social OpenGraph Preview" />
                     </div>
-                    <div className="p-4">
-                      <div className="text-[11px] font-mono-tabular text-[#6842D9]">
-                        pocketfoyer.demo/m/maison-kora-solstice
+                    <div className="p-4 flex items-center justify-between gap-3">
+                      <div className="min-w-0">
+                        <h3 className="font-display text-base font-semibold truncate">Designing Futures Forum 2027</h3>
+                        <p className="text-[11px] text-[#5C5768] truncate">2-day architecture & systems gathering</p>
                       </div>
-                      <h3 className="font-display text-lg font-semibold mt-0.5">
-                        Solstice Extrait by Maison Kora
-                      </h3>
-                      <p className="text-xs text-[#433F50] mt-1">
-                        Numbered first edition fragrance launch & priority discovery waitlist.
-                      </p>
+                      <Link
+                        to="/m/lagos-design-forum"
+                        className="px-3 py-1.5 rounded bg-[#181522] text-[#DDF44A] text-[11px] font-semibold shrink-0"
+                      >
+                        Open
+                      </Link>
+                    </div>
+                  </div>
+                ) : shareContext === 'email' ? (
+                  <div className="w-full max-w-md rounded-xl bg-[#FCFBF7] text-[#181522] overflow-hidden border border-white/15 shadow-xl relative z-10">
+                    <div className="px-4 py-2.5 bg-[#F3F1EE] border-b border-[#181522]/10 text-[11px] space-y-0.5">
+                      <div><span className="text-[#5C5768]">Subject:</span> <span className="font-semibold">Your invitation — Designing Futures Forum 2027</span></div>
+                      <div className="text-[#5C5768]">From: curators@lagosdesignforum.demo</div>
+                    </div>
+                    <div className="p-5 space-y-3 text-center">
+                      <div className="aspect-[16/7] rounded-lg overflow-hidden border border-[#181522]/10">
+                        <SafeImage src={IMG.summit} alt="Email Dispatch Banner" />
+                      </div>
+                      <h3 className="font-display text-lg font-semibold">Programme & Express Entry Ready</h3>
+                      <p className="text-xs text-[#433F50]">Open the interactive microsite to browse session tracks and save your QR badge.</p>
+                      <Link
+                        to="/m/lagos-design-forum"
+                        className="inline-flex items-center justify-center px-4 py-2 min-h-[38px] rounded-lg bg-[#6842D9] text-white text-xs font-semibold"
+                      >
+                        Open Forum Microsite →
+                      </Link>
+                    </div>
+                  </div>
+                ) : (
+                  <div className="w-full max-w-md rounded-xl bg-white text-[#181522] overflow-hidden border border-white/15 shadow-xl relative z-10">
+                    <div className="px-3 py-2 bg-[#F3F1EE] border-b border-[#181522]/10 flex items-center gap-2">
+                      <div className="flex gap-1">
+                        <span className="w-2 h-2 rounded-full bg-[#181522]/25" />
+                        <span className="w-2 h-2 rounded-full bg-[#181522]/25" />
+                      </div>
+                      <div className="flex-1 bg-white rounded px-2.5 py-1 text-[10px] font-mono-tabular text-[#5C5768] truncate border border-[#181522]/10">
+                        https://pocketfoyer.demo/m/lagos-design-forum
+                      </div>
+                    </div>
+                    <div className="aspect-[16/8]">
+                      <SafeImage src={IMG.summit} alt="Browser Full View" />
+                    </div>
+                    <div className="p-4 flex items-center justify-between gap-3">
+                      <div>
+                        <div className="text-[10px] uppercase tracking-wider font-semibold text-[#6842D9]">Zero Guest Login</div>
+                        <h3 className="font-display text-base font-semibold">Instant Mobile & Desktop Load</h3>
+                      </div>
+                      <Link
+                        to="/m/lagos-design-forum"
+                        className="px-3.5 py-2 rounded-lg bg-[#DDF44A] text-[#181522] text-xs font-semibold shrink-0"
+                      >
+                        Launch
+                      </Link>
                     </div>
                   </div>
                 )}
@@ -980,7 +1060,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION 11 — THE CREATIVE SHOWCASE */}
+      {/* SECTION 11 — THE CREATIVE SHOWCASE (EXHIBITION LEAD + ARCHITECTURAL INDEX) */}
       <section className="py-20 sm:py-24 bg-[#FCFBF7] border-b border-[#181522]/12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionIndexHeader
@@ -994,8 +1074,63 @@ export const HomePage: React.FC = () => {
             }
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
-            {state.showcaseEntries.slice(0, 6).map((entry) => {
+          {state.showcaseEntries[0] && (() => {
+            const lead = state.showcaseEntries[0];
+            const leadTpl = state.templates.find((t) => t.id === lead.templateId);
+            const leadTarget = lead.demoSlug
+              ? `/m/${lead.demoSlug}`
+              : leadTpl
+              ? `/templates/${leadTpl.slug}/preview`
+              : '/showcase';
+            return (
+              <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 rounded-xl overflow-hidden bg-[#181522] text-[#FCFBF7] border border-[#181522] relative">
+                <div className="lg:col-span-7 aspect-[16/10] lg:aspect-auto lg:min-h-[340px] overflow-hidden">
+                  <SafeImage src={lead.coverImage} alt={lead.title} className="w-full h-full object-cover" />
+                </div>
+                <div className="lg:col-span-5 p-6 sm:p-9 flex flex-col justify-between relative">
+                  <ArchitecturalCornerMarks tone="light" />
+                  <div className="space-y-3 relative z-10">
+                    <div className="font-mono-tabular text-[11px] uppercase tracking-wider text-[#DDF44A]">
+                      01 · Featured Commission · {lead.category}
+                    </div>
+                    <h3 className="font-display text-2xl sm:text-3xl font-semibold leading-tight">
+                      {lead.title}
+                    </h3>
+                    <p className="text-sm text-[#FCFBF7]/80 leading-relaxed">{lead.description}</p>
+                    <div className="pt-1 flex flex-wrap gap-1.5">
+                      {lead.highlights.map((h) => (
+                        <span
+                          key={h}
+                          className="px-2.5 py-1 rounded bg-white/10 text-[11px] text-[#FCFBF7]/90"
+                        >
+                          {h}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="pt-6 mt-6 border-t border-white/12 flex flex-wrap items-center justify-between gap-3 relative z-10">
+                    <Link
+                      to={leadTarget}
+                      className="px-4 py-2.5 min-h-[44px] inline-flex items-center rounded-lg bg-[#DDF44A] text-[#181522] text-xs font-semibold hover:bg-[#CEE635] transition-colors"
+                    >
+                      {lead.demoSlug ? 'Step Inside Live Demo →' : 'Open Interactive Preview →'}
+                    </Link>
+                    {leadTpl && (
+                      <Link
+                        to={`/create?template=${leadTpl.slug}`}
+                        className="text-xs font-semibold text-[#FCFBF7]/85 hover:text-[#DDF44A] min-h-[36px] inline-flex items-center"
+                      >
+                        Use This Structure
+                      </Link>
+                    )}
+                  </div>
+                </div>
+              </div>
+            );
+          })()}
+
+          <div className="mt-6 bg-white border border-[#181522]/14 rounded-xl divide-y divide-[#181522]/10 overflow-hidden">
+            {state.showcaseEntries.slice(1, 6).map((entry, idx) => {
               const linkedTpl = state.templates.find((t) => t.id === entry.templateId);
               const targetUrl = entry.demoSlug
                 ? `/m/${entry.demoSlug}`
@@ -1003,35 +1138,46 @@ export const HomePage: React.FC = () => {
                 ? `/templates/${linkedTpl.slug}/preview`
                 : '/showcase';
               return (
-                <article
+                <div
                   key={entry.id}
-                  className="bg-white border border-[#181522]/14 rounded-xl overflow-hidden flex flex-col justify-between group foyer-card-interactive"
+                  className="p-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[#FCFBF7] transition-colors"
                 >
-                  <div>
-                    <div className="aspect-[16/10] overflow-hidden bg-[#F3F1EE]">
-                      <SafeImage
-                        src={entry.coverImage}
-                        alt={entry.title}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
+                  <div className="flex items-start sm:items-center gap-4 min-w-0 flex-1">
+                    <span className="font-mono-tabular text-xs font-semibold text-[#6842D9] shrink-0 pt-1 sm:pt-0">
+                      0{idx + 2}
+                    </span>
+                    <div className="w-16 h-12 rounded-md overflow-hidden border border-[#181522]/12 shrink-0 bg-[#F3F1EE]">
+                      <SafeImage src={entry.coverImage} alt={entry.title} />
                     </div>
-                    <div className="p-5">
-                      <div className="text-xs text-[#5C5768]">
-                        {entry.creatorLabel} · {entry.category}
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-2 text-[11px] text-[#5C5768]">
+                        <span>{entry.creatorLabel}</span>
+                        <span aria-hidden="true">·</span>
+                        <span className="font-mono-tabular">{entry.style}</span>
                       </div>
-                      <h3 className="font-display text-lg font-semibold mt-1">{entry.title}</h3>
-                      <p className="text-xs text-[#433F50] mt-1.5 leading-relaxed line-clamp-2">
-                        {entry.description}
-                      </p>
+                      <h3 className="font-display text-base sm:text-lg font-semibold text-[#181522] truncate">
+                        {entry.title}
+                      </h3>
+                      <p className="text-xs text-[#433F50] line-clamp-1 mt-0.5">{entry.description}</p>
                     </div>
                   </div>
-                  <div className="px-5 pb-5 flex items-center justify-between text-xs font-semibold border-t border-[#181522]/8 pt-3.5">
-                    <Link to={targetUrl} className="text-[#6842D9] hover:underline">
-                      {entry.demoSlug ? 'Open Demo Link →' : 'Open Interactive Preview →'}
+                  <div className="flex items-center gap-2 sm:shrink-0 pl-8 sm:pl-0">
+                    <Link
+                      to={targetUrl}
+                      className="px-3.5 py-2 min-h-[40px] inline-flex items-center rounded-lg bg-[#F3F1EE] text-[#181522] text-xs font-semibold hover:bg-[#181522] hover:text-white transition-colors"
+                    >
+                      {entry.demoSlug ? 'Open Demo →' : 'Interactive Preview →'}
                     </Link>
-                    <span className="font-mono-tabular text-[#5C5768]">{entry.style}</span>
+                    {linkedTpl && (
+                      <Link
+                        to={`/templates/${linkedTpl.slug}`}
+                        className="px-3 py-2 min-h-[40px] inline-flex items-center rounded-lg border border-[#181522]/15 text-xs font-semibold text-[#5C5768] hover:border-[#6842D9] hover:text-[#6842D9] transition-colors"
+                      >
+                        Template
+                      </Link>
+                    )}
                   </div>
-                </article>
+                </div>
               );
             })}
           </div>
@@ -1099,7 +1245,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION 13 — MADE FOR YOUR WORLD */}
+      {/* SECTION 13 — MADE FOR YOUR WORLD (REGIONAL CORRIDORS MATRIX) */}
       <section className="py-20 sm:py-24 bg-[#FCFBF7] border-b border-[#181522]/12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionIndexHeader
@@ -1108,31 +1254,71 @@ export const HomePage: React.FC = () => {
             title="Designed for creative communities across Lagos, London, Accra, Nairobi, and beyond."
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-5 mt-10">
-            <div className="md:col-span-7 rounded-xl overflow-hidden relative min-h-[300px] border border-[#181522]/15 group">
-              <SafeImage
-                src={IMG.summit}
-                alt="Contemporary design forum in Lagos"
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#181522]/90 via-[#181522]/25 to-transparent p-6 flex flex-col justify-end text-white">
-                <span className="text-xs text-[#DDF44A] font-medium">Cultural Forums & Exhibitions</span>
-                <p className="font-display text-xl font-semibold mt-1">
-                  From Victoria Island gallery openings to university symposiums.
-                </p>
-              </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-10 items-stretch">
+            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 border border-[#181522]/15 rounded-xl bg-white overflow-hidden divide-y sm:divide-y-0">
+              {[
+                {
+                  city: 'Lagos · Ikoyi & VI',
+                  scene: 'Conservatory vows, gallery salons & architecture forums',
+                  note: 'WhatsApp-first guest cards with express QR gate lists built for lively door hosts.',
+                },
+                {
+                  city: 'London · Hackney & Soho',
+                  scene: 'Fragrance editions, vinyl listening nights & supper clubs',
+                  note: 'High-contrast lookbooks and seat waitlists that load instantaneously on underground commutes.',
+                },
+                {
+                  city: 'Accra · Osu & Cantonments',
+                  scene: 'December homecoming dinners, resort capsules & studio tours',
+                  note: 'Multi-day itineraries and dress-code briefs shared effortlessly across diaspora circles.',
+                },
+                {
+                  city: 'Nairobi · Westlands',
+                  scene: 'Design workshops, artisan showcases & film screenings',
+                  note: 'Multi-track schedules paired with low-bandwidth imagery and instant calendar saves.',
+                },
+              ].map((corridor, idx) => (
+                <div
+                  key={corridor.city}
+                  className={`p-6 flex flex-col justify-between ${
+                    idx % 2 === 1 ? 'sm:border-l border-[#181522]/12' : ''
+                  } ${idx >= 2 ? 'sm:border-t border-[#181522]/12' : ''}`}
+                >
+                  <div>
+                    <div className="font-mono-tabular text-[11px] font-semibold uppercase tracking-wider text-[#6842D9]">
+                      0{idx + 1} · {corridor.city}
+                    </div>
+                    <h3 className="font-display text-lg font-semibold text-[#181522] mt-2">
+                      {corridor.scene}
+                    </h3>
+                  </div>
+                  <p className="text-xs text-[#433F50] leading-relaxed mt-3">{corridor.note}</p>
+                </div>
+              ))}
             </div>
-            <div className="md:col-span-5 rounded-xl overflow-hidden relative min-h-[300px] border border-[#181522]/15 group">
-              <SafeImage
-                src={IMG.fashion}
-                alt="African fashion lookbook"
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#181522]/90 via-[#181522]/25 to-transparent p-6 flex flex-col justify-end text-white">
-                <span className="text-xs text-[#DDF44A] font-medium">Independent Fashion & Craft</span>
-                <p className="font-display text-xl font-semibold mt-1">
-                  Tactile lookbooks and showroom bookings in one mobile-ready link.
-                </p>
+
+            <div className="lg:col-span-5 grid grid-cols-2 gap-4">
+              <div className="rounded-xl overflow-hidden border border-[#181522]/15 relative min-h-[240px] group">
+                <SafeImage
+                  src={IMG.ceramic}
+                  alt="Artisan ceramic showcase"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-[#181522]/90 via-[#181522]/30 to-transparent text-white">
+                  <span className="text-[10px] font-mono-tabular uppercase tracking-wider text-[#DDF44A]">Maker Studios</span>
+                  <div className="font-display text-sm font-semibold mt-0.5">Ceramic & Object Editions</div>
+                </div>
+              </div>
+              <div className="rounded-xl overflow-hidden border border-[#181522]/15 relative min-h-[240px] group">
+                <SafeImage
+                  src={IMG.birthday}
+                  alt="Evening rooftop gathering"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-[#181522]/90 via-[#181522]/30 to-transparent text-white">
+                  <span className="text-[10px] font-mono-tabular uppercase tracking-wider text-[#DDF44A]">Private Tables</span>
+                  <div className="font-display text-sm font-semibold mt-0.5">Supper Clubs & Soirées</div>
+                </div>
               </div>
             </div>
           </div>

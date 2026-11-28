@@ -134,16 +134,16 @@ export const DashboardOverviewPage: React.FC = () => {
         {/* Left 2 Columns: Recent Experiences + Recent Registrations */}
         <div className="lg:col-span-2 space-y-6 min-w-0">
           <section className="bg-white rounded-xl border border-[#181522]/10 p-4 sm:p-6">
-            <div className="flex items-center justify-between mb-5">
+            <div className="flex items-center justify-between gap-3 mb-5">
               <div>
-                <h2 className="font-display text-lg font-semibold text-[#181522]">My Experiences</h2>
-                <p className="text-xs text-[#5C5768]">Jump straight back into drafts or live sites.</p>
+                <h2 className="font-display text-lg font-semibold text-[#181522]">Active Momentum &amp; Door Operations</h2>
+                <p className="text-xs text-[#5C5768]">Track response velocity and launch live gate check-in for active rooms.</p>
               </div>
               <Link
                 to="/dashboard/experiences"
-                className="text-xs font-semibold text-[#6842D9] hover:underline inline-flex items-center gap-1"
+                className="text-xs font-semibold text-[#6842D9] hover:underline inline-flex items-center gap-1 shrink-0"
               >
-                <span>View all</span>
+                <span>All projects</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -157,31 +157,34 @@ export const DashboardOverviewPage: React.FC = () => {
                 </p>
                 <Link
                   to="/create"
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#6842D9] text-white text-xs font-semibold hover:bg-[#39216F]"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 min-h-[40px] rounded-lg bg-[#6842D9] text-white text-xs font-semibold hover:bg-[#39216F]"
                 >
                   <Plus className="w-3.5 h-3.5" /> Start First Experience
                 </Link>
               </div>
             ) : (
-              <div className="space-y-3">
+              <div className="divide-y divide-[#181522]/10 border border-[#181522]/12 rounded-xl bg-[#FCFBF7] overflow-hidden">
                 {userProjects.slice(0, 4).map((project) => {
                   const tpl = state.templates.find((t) => t.id === project.templateId);
-                  const regCount = state.registrations.filter((r) => r.projectId === project.id).length;
+                  const projectRegs = state.registrations.filter((r) => r.projectId === project.id);
+                  const checkedCount = projectRegs.filter((r) => r.attendanceStatus === 'checked_in').length;
+                  const targetCap = project.registrationSettings.capacityLimit || Math.max(projectRegs.length, 20);
+                  const fillPct = Math.min(100, Math.round((projectRegs.length / targetCap) * 100));
                   return (
                     <div
                       key={project.id}
-                      className="foyer-card-interactive flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-3.5 rounded-xl border border-[#181522]/12 hover:border-[#6842D9]/50 bg-[#FCFBF7]"
+                      className="p-3.5 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3.5 hover:bg-white transition-colors"
                     >
-                      <div className="flex items-center gap-3.5 min-w-0">
-                        <div className="w-14 h-14 rounded-lg overflow-hidden shrink-0 border border-[#181522]/10">
+                      <div className="flex items-start sm:items-center gap-3.5 min-w-0 flex-1">
+                        <div className="w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-[#181522]/10">
                           <SafeImage
                             src={project.media[0]?.url || tpl?.coverImage}
                             alt={project.title}
                             className="w-full h-full object-cover"
                           />
                         </div>
-                        <div className="min-w-0">
-                          <div className="flex items-center gap-2 text-xs text-[#5C5768]">
+                        <div className="min-w-0 flex-1">
+                          <div className="flex flex-wrap items-center gap-2 text-[11px] text-[#5C5768]">
                             <span
                               className={`font-semibold uppercase tracking-wider ${
                                 project.status === 'published'
@@ -194,29 +197,43 @@ export const DashboardOverviewPage: React.FC = () => {
                               {project.status}
                             </span>
                             <span>·</span>
-                            <span className="truncate">{tpl?.category || project.purpose}</span>
+                            <span className="font-mono-tabular truncate">/m/{project.slug}</span>
                           </div>
                           <h3 className="font-display text-sm font-semibold text-[#181522] truncate mt-0.5">
                             {project.title}
                           </h3>
-                          <p className="text-xs font-mono text-[#5C5768] truncate">
-                            /m/{project.slug} · {project.analytics.views} views · {regCount} guests
-                          </p>
+                          <div className="mt-1.5 flex items-center gap-3 text-[11px] text-[#5C5768] tabular-nums">
+                            <div className="w-20 h-1.5 rounded-full bg-[#181522]/10 overflow-hidden shrink-0">
+                              <div className="h-full bg-[#6842D9]" style={{ width: `${fillPct}%` }} />
+                            </div>
+                            <span className="truncate">
+                              {projectRegs.length} RSVPs · {checkedCount} checked in · {project.analytics.views} views
+                            </span>
+                          </div>
                         </div>
                       </div>
-                      <div className="flex items-center gap-2 shrink-0">
+                      <div className="flex flex-wrap items-center gap-2 shrink-0">
+                        {project.status === 'published' && (
+                          <Link
+                            to={`/dashboard/projects/${project.id}?tab=checkin`}
+                            className="min-h-[40px] px-3 py-1.5 rounded-lg border border-[#181522]/15 bg-white text-xs font-semibold text-[#181522] hover:border-[#6842D9] inline-flex items-center gap-1"
+                          >
+                            Door Gate
+                          </Link>
+                        )}
                         {project.status === 'published' && (
                           <Link
                             to={`/m/${project.slug}`}
-                            className="min-h-[38px] px-3 py-1.5 rounded-lg border border-[#181522]/15 text-xs font-medium text-[#181522] hover:bg-white inline-flex items-center gap-1"
+                            aria-label={`Open live microsite ${project.title}`}
+                            className="min-h-[40px] px-2.5 py-1.5 rounded-lg border border-[#181522]/15 bg-white text-xs font-medium text-[#181522] hover:border-[#6842D9] inline-flex items-center gap-1"
                           >
-                            <ExternalLink className="w-3 h-3" /> Live
+                            <ExternalLink className="w-3.5 h-3.5" />
                           </Link>
                         )}
                         <button
                           type="button"
                           onClick={() => navigate(`/dashboard/projects/${project.id}`)}
-                          className="min-h-[38px] px-3.5 py-1.5 rounded-lg bg-[#181522] text-white text-xs font-medium hover:bg-[#39216F] transition-colors"
+                          className="min-h-[40px] px-3.5 py-1.5 rounded-lg bg-[#181522] text-white text-xs font-medium hover:bg-[#39216F] transition-colors"
                         >
                           Manage
                         </button>

@@ -61,7 +61,7 @@ export const SplashIntro: React.FC<{ onComplete: () => void }> = ({ onComplete }
 
         {/* Architectural top folio bar */}
         <div className="absolute top-4 left-4 right-4 sm:top-6 sm:left-8 sm:right-8 z-20 flex items-center justify-between">
-          <span className="font-mono-tabular text-[11px] tracking-[0.18em] uppercase text-[#FCFBF7]/60">
+          <span className="font-mono-tabular text-[11px] tracking-[0.18em] uppercase text-[#FCFBF7]/75">
             Digital Threshold Studio
           </span>
           <button

@@ -296,7 +296,7 @@ export const ProBuilderPage: React.FC = () => {
             onClick={undo}
             disabled={history.length === 0}
             aria-label="Undo"
-            className="w-9 h-9 rounded-lg border border-white/15 flex items-center justify-center disabled:opacity-30"
+            className="hidden sm:flex w-9 h-9 rounded-lg border border-white/15 items-center justify-center disabled:opacity-30"
           >
             <Undo2 className="w-3.5 h-3.5" />
           </button>
@@ -305,7 +305,7 @@ export const ProBuilderPage: React.FC = () => {
             onClick={redo}
             disabled={future.length === 0}
             aria-label="Redo"
-            className="w-9 h-9 rounded-lg border border-white/15 flex items-center justify-center disabled:opacity-30"
+            className="hidden sm:flex w-9 h-9 rounded-lg border border-white/15 items-center justify-center disabled:opacity-30"
           >
             <Redo2 className="w-3.5 h-3.5" />
           </button>
@@ -415,7 +415,7 @@ export const ProBuilderPage: React.FC = () => {
                         onClick={() => moveSection(idx, -1)}
                         disabled={idx === 0}
                         aria-label="Move up"
-                        className="min-w-[34px] min-h-[34px] p-1.5 rounded border border-[#181522]/10 flex items-center justify-center disabled:opacity-30"
+                        className="min-w-[40px] min-h-[40px] lg:min-w-[34px] lg:min-h-[34px] p-1.5 rounded border border-[#181522]/10 flex items-center justify-center disabled:opacity-30"
                       >
                         <ArrowUp className="w-3.5 h-3.5" />
                       </button>
@@ -424,7 +424,7 @@ export const ProBuilderPage: React.FC = () => {
                         onClick={() => moveSection(idx, 1)}
                         disabled={idx === sections.length - 1}
                         aria-label="Move down"
-                        className="min-w-[34px] min-h-[34px] p-1.5 rounded border border-[#181522]/10 flex items-center justify-center disabled:opacity-30"
+                        className="min-w-[40px] min-h-[40px] lg:min-w-[34px] lg:min-h-[34px] p-1.5 rounded border border-[#181522]/10 flex items-center justify-center disabled:opacity-30"
                       >
                         <ArrowDown className="w-3.5 h-3.5" />
                       </button>
@@ -436,7 +436,7 @@ export const ProBuilderPage: React.FC = () => {
                           setSelectedId(dup.id);
                         }}
                         aria-label="Duplicate section"
-                        className="min-w-[34px] min-h-[34px] p-1.5 rounded border border-[#181522]/10 flex items-center justify-center"
+                        className="min-w-[40px] min-h-[40px] lg:min-w-[34px] lg:min-h-[34px] p-1.5 rounded border border-[#181522]/10 flex items-center justify-center"
                       >
                         <Copy className="w-3.5 h-3.5" />
                       </button>
@@ -448,7 +448,7 @@ export const ProBuilderPage: React.FC = () => {
                           )
                         }
                         aria-label="Toggle visibility"
-                        className="min-w-[34px] min-h-[34px] p-1.5 rounded border border-[#181522]/10 flex items-center justify-center"
+                        className="min-w-[40px] min-h-[40px] lg:min-w-[34px] lg:min-h-[34px] p-1.5 rounded border border-[#181522]/10 flex items-center justify-center"
                       >
                         {sec.visible ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5 text-[#5C5768]" />}
                       </button>
@@ -458,7 +458,7 @@ export const ProBuilderPage: React.FC = () => {
                           setSelectedId(sec.id);
                           setMobilePane('inspector');
                         }}
-                        className="lg:hidden px-2.5 min-h-[34px] rounded bg-[#F0EBFF] text-[#39216F] text-[11px] font-semibold"
+                        className="lg:hidden px-3 min-h-[40px] rounded bg-[#F0EBFF] text-[#39216F] text-xs font-semibold"
                       >
                         Edit →
                       </button>
@@ -467,7 +467,7 @@ export const ProBuilderPage: React.FC = () => {
                         disabled={sections.length <= 1}
                         onClick={() => commitSections(sections.filter((s) => s.id !== sec.id))}
                         aria-label="Delete section"
-                        className="min-w-[34px] min-h-[34px] p-1.5 rounded border border-red-200 text-[#DC2626] ml-auto flex items-center justify-center disabled:opacity-30"
+                        className="min-w-[40px] min-h-[40px] lg:min-w-[34px] lg:min-h-[34px] p-1.5 rounded border border-red-200 text-[#DC2626] ml-auto flex items-center justify-center disabled:opacity-30"
                       >
                         <Trash2 className="w-3.5 h-3.5" />
                       </button>
@@ -531,16 +531,36 @@ export const ProBuilderPage: React.FC = () => {
             <span>{sections.filter((s) => s.visible).length}/{sections.length} VISIBLE BLOCKS</span>
           </div>
           <div className="lg:hidden w-full mb-3 px-3 py-2 rounded-lg bg-white/95 border border-[#181522]/12 flex items-center justify-between gap-2 text-xs shrink-0">
-            <span className="truncate text-[#433F50]">
+            <span className="truncate text-[#433F50] min-w-0 flex-1">
               Selected: <strong className="text-[#181522]">{selectedSection?.title || 'Section'}</strong>
             </span>
-            <button
-              type="button"
-              onClick={() => setMobilePane('inspector')}
-              className="px-3 py-1.5 rounded-lg bg-[#6842D9] text-white font-semibold shrink-0"
-            >
-              Edit Block →
-            </button>
+            <div className="flex items-center gap-1.5 shrink-0">
+              <button
+                type="button"
+                onClick={undo}
+                disabled={history.length === 0}
+                aria-label="Undo"
+                className="sm:hidden w-9 h-9 rounded-lg border border-[#181522]/15 flex items-center justify-center disabled:opacity-30"
+              >
+                <Undo2 className="w-3.5 h-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={redo}
+                disabled={future.length === 0}
+                aria-label="Redo"
+                className="sm:hidden w-9 h-9 rounded-lg border border-[#181522]/15 flex items-center justify-center disabled:opacity-30"
+              >
+                <Redo2 className="w-3.5 h-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setMobilePane('inspector')}
+                className="px-3 min-h-[36px] rounded-lg bg-[#6842D9] text-white font-semibold shrink-0"
+              >
+                Edit Block →
+              </button>
+            </div>
           </div>
           <div
             className={`w-full bg-white rounded-xl shadow-xl border border-[#181522]/15 overflow-hidden self-start transition-all ${
@@ -631,7 +651,7 @@ export const ProBuilderPage: React.FC = () => {
                   type="text"
                   value={selectedSection.title}
                   onChange={(e) => updateSelected({ title: e.target.value })}
-                  className="w-full px-3 py-2 rounded-lg border border-[#181522]/15 text-sm"
+                  className="w-full min-h-[42px] px-3 py-2 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                 />
               </div>
 
@@ -641,7 +661,7 @@ export const ProBuilderPage: React.FC = () => {
                   type="text"
                   value={selectedSection.subtitle || ''}
                   onChange={(e) => updateSelected({ subtitle: e.target.value })}
-                  className="w-full px-3 py-2 rounded-lg border border-[#181522]/15 text-sm"
+                  className="w-full min-h-[42px] px-3 py-2 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                 />
               </div>
 
@@ -651,7 +671,7 @@ export const ProBuilderPage: React.FC = () => {
                   rows={3}
                   value={selectedSection.body || ''}
                   onChange={(e) => updateSelected({ body: e.target.value })}
-                  className="w-full px-3 py-2 rounded-lg border border-[#181522]/15 text-sm"
+                  className="w-full px-3 py-2 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                 />
               </div>
 
@@ -661,7 +681,7 @@ export const ProBuilderPage: React.FC = () => {
                   type="text"
                   value={selectedSection.ctaLabel || ''}
                   onChange={(e) => updateSelected({ ctaLabel: e.target.value })}
-                  className="w-full px-3 py-2 rounded-lg border border-[#181522]/15 text-sm"
+                  className="w-full min-h-[42px] px-3 py-2 rounded-lg border border-[#181522]/15 text-base sm:text-sm"
                 />
               </div>
 
@@ -723,14 +743,14 @@ export const ProBuilderPage: React.FC = () => {
                       key={idx}
                       type="button"
                       onClick={() => updateSelected({ imageUrl: imgUrl || undefined })}
-                      className={`w-10 h-10 rounded-lg border overflow-hidden text-[10px] ${
+                      className={`w-11 h-11 rounded-lg border overflow-hidden text-[10px] ${
                         (selectedSection.imageUrl || '') === imgUrl ? 'ring-2 ring-[#6842D9]' : 'border-[#181522]/15'
                       }`}
                     >
                       {imgUrl ? <img src={imgUrl} alt="" className="w-full h-full object-cover" /> : 'None'}
                     </button>
                   ))}
-                  <label className="px-2.5 h-10 rounded-lg border border-[#181522]/15 bg-[#FCFBF7] text-[11px] font-semibold inline-flex items-center gap-1 cursor-pointer hover:bg-[#F3F1EE]">
+                  <label className="px-3 h-11 rounded-lg border border-[#181522]/15 bg-[#FCFBF7] text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer hover:bg-[#F3F1EE]">
                     <Upload className="w-3.5 h-3.5 text-[#6842D9]" />
                     <span>Upload</span>
                     <input

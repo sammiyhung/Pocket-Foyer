@@ -303,13 +303,13 @@ export const PublicLayout: React.FC = () => {
                   <div className="col-span-4 bg-[#181522] foyer-ambient-dark text-[#FCFBF7] p-6 flex flex-col justify-between relative overflow-hidden">
                     <div className="relative z-10">
                       <span className="font-mono-tabular text-[11px] uppercase tracking-[0.16em] text-[#DDF44A]">
-                        Guided Creation
+                        Instant Readiness
                       </span>
                       <h4 className="font-display text-xl font-semibold mt-2 leading-snug">
-                        No blank canvas or layout guesswork.
+                        From blank brief to mobile-ready doorway in five minutes.
                       </h4>
-                      <p className="text-xs text-[#FCFBF7]/75 mt-2 leading-relaxed">
-                        Pick an experience, enter your story and dates, and publish your shareable link in minutes.
+                      <p className="text-xs text-[#FCFBF7]/80 mt-2 leading-relaxed">
+                        Every format brings tailored content fields, RSVP capture, and a downloadable QR pass right out of the box.
                       </p>
                     </div>
                     <button
@@ -426,10 +426,10 @@ export const PublicLayout: React.FC = () => {
                   </button>
                   {(mobileAccordion === 'explore' || typeof window === 'undefined') && (
                     <div className="pl-3 pt-1 space-y-1 text-sm text-[#FCFBF7]/85">
-                      <Link to="/templates" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Template Library</Link>
-                      <Link to="/showcase" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Showcase & Inspiration</Link>
-                      <Link to="/features" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Interactive Features</Link>
-                      <Link to="/custom-design" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Custom Experiences</Link>
+                      <Link to="/templates" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Template Library</Link>
+                      <Link to="/showcase" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Showcase & Inspiration</Link>
+                      <Link to="/features" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Interactive Features</Link>
+                      <Link to="/custom-design" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Custom Experiences</Link>
                     </div>
                   )}
                 </div>
@@ -445,12 +445,12 @@ export const PublicLayout: React.FC = () => {
                   </button>
                   {mobileAccordion === 'use-cases' && (
                     <div className="pl-3 pt-1 space-y-1 text-sm text-[#FCFBF7]/85">
-                      <Link to="/use-cases" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">All Use Cases</Link>
-                      <Link to="/use-cases/weddings-celebrations" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Weddings & Celebrations</Link>
-                      <Link to="/use-cases/products-launches" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Products & Launches</Link>
-                      <Link to="/use-cases/events-conferences" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Events & Conferences</Link>
-                      <Link to="/use-cases/entertainment-releases" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Entertainment & Releases</Link>
-                      <Link to="/use-cases/business-brands" className="min-h-[40px] flex items-center hover:text-[#DDF44A]">Business & Showcases</Link>
+                      <Link to="/use-cases" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">All Use Cases</Link>
+                      <Link to="/use-cases/weddings-celebrations" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Weddings & Celebrations</Link>
+                      <Link to="/use-cases/products-launches" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Products & Launches</Link>
+                      <Link to="/use-cases/events-conferences" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Events & Conferences</Link>
+                      <Link to="/use-cases/entertainment-releases" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Entertainment & Releases</Link>
+                      <Link to="/use-cases/business-brands" className="min-h-[44px] flex items-center hover:text-[#DDF44A]">Business & Showcases</Link>
                     </div>
                   )}
                 </div>

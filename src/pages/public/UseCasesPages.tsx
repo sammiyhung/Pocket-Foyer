@@ -159,33 +159,56 @@ export const UseCasesPage: React.FC = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="space-y-6">
           {USE_CASES.map((uc, idx) => (
             <Link
               key={uc.slug}
               to={`/use-cases/${uc.slug}`}
-              className="bg-white border border-[#181522]/14 rounded-xl overflow-hidden flex flex-col justify-between group foyer-card-interactive hover:border-[#6842D9]"
+              className="bg-white border border-[#181522]/14 rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch group foyer-card-interactive hover:border-[#6842D9]"
             >
-              <div>
-                <div className="aspect-[16/10] overflow-hidden relative bg-[#F3F1EE]">
-                  <SafeImage
-                    src={uc.heroImage}
-                    alt={uc.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <span className="absolute top-3 left-3 font-mono-tabular text-[10px] px-2 py-0.5 bg-[#181522]/85 text-[#DDF44A] rounded">
-                    0{idx + 1}
-                  </span>
-                </div>
-                <div className="p-6">
-                  <div className="text-xs font-medium text-[#6842D9]">{uc.eyebrow}</div>
-                  <h2 className="font-display text-2xl font-semibold text-[#181522] mt-1">{uc.title}</h2>
-                  <p className="text-sm text-[#433F50] mt-2 leading-relaxed">{uc.headline}</p>
-                </div>
+              <div className={`lg:col-span-5 aspect-[16/10] lg:aspect-auto lg:min-h-[250px] overflow-hidden relative bg-[#F3F1EE] ${idx % 2 === 1 ? 'lg:order-2' : ''}`}>
+                <SafeImage
+                  src={uc.heroImage}
+                  alt={uc.title}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <span className="absolute top-3.5 left-3.5 font-mono-tabular text-[11px] px-2.5 py-1 bg-[#181522]/90 text-[#DDF44A] rounded">
+                  0{idx + 1} · {uc.eyebrow}
+                </span>
               </div>
-              <div className="px-6 pb-6 text-xs font-semibold text-[#181522] group-hover:text-[#6842D9] inline-flex items-center gap-1.5">
-                <span>Explore {uc.title}</span>
-                <ArrowRight className="w-3.5 h-3.5" />
+              <div className={`lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between ${idx % 2 === 1 ? 'lg:order-1' : ''}`}>
+                <div>
+                  <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#181522] group-hover:text-[#6842D9] transition-colors">
+                    {uc.title}
+                  </h2>
+                  <p className="text-sm sm:text-base font-medium text-[#181522]/90 mt-1.5">{uc.headline}</p>
+                  <p className="text-xs sm:text-sm text-[#433F50] mt-2 leading-relaxed">{uc.summary}</p>
+                  <div className="mt-4 pt-4 border-t border-[#181522]/10 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-[#433F50]">
+                    <div>
+                      <div className="font-mono-tabular text-[10px] uppercase tracking-wider text-[#6842D9] font-semibold mb-1">
+                        Interactive Signature
+                      </div>
+                      <ul className="space-y-1">
+                        {uc.highlights.slice(0, 2).map((h) => (
+                          <li key={h}>· {h}</li>
+                        ))}
+                      </ul>
+                    </div>
+                    {uc.examples[0] && (
+                      <div>
+                        <div className="font-mono-tabular text-[10px] uppercase tracking-wider text-[#5C5768] font-semibold mb-1">
+                          Featured Format
+                        </div>
+                        <div className="font-semibold text-[#181522]">{uc.examples[0].title}</div>
+                        <div className="text-[#5C5768]">{uc.examples[0].note}</div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+                <div className="mt-5 pt-2 text-xs font-semibold text-[#6842D9] inline-flex items-center gap-1.5 min-h-[36px]">
+                  <span>Explore {uc.title}</span>
+                  <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
+                </div>
               </div>
             </Link>
           ))}

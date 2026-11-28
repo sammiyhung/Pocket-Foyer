@@ -170,7 +170,7 @@ export const TemplatesPage: React.FC = () => {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Wedding, vinyl, fragrance..."
-                className="w-full h-[42px] pl-10 pr-3.5 rounded-lg bg-white border border-[#181522]/15 text-sm focus:border-[#6842D9]"
+                className="w-full min-h-[44px] sm:min-h-[42px] pl-10 pr-3.5 rounded-lg bg-white border border-[#181522]/15 text-base sm:text-sm focus:border-[#6842D9]"
               />
             </div>
           </div>
@@ -345,13 +345,13 @@ export const TemplatesPage: React.FC = () => {
                   <div className="px-5 pb-5 flex items-center gap-2">
                     <Link
                       to={`/templates/${tpl.slug}/preview`}
-                      className="flex-1 py-2.5 min-h-[40px] rounded-lg bg-[#F3F1EE] text-[#181522] text-xs font-semibold text-center hover:bg-[#181522] hover:text-white transition-colors inline-flex items-center justify-center gap-1.5"
+                      className="flex-1 py-2.5 min-h-[44px] rounded-lg bg-[#F3F1EE] text-[#181522] text-xs font-semibold text-center hover:bg-[#181522] hover:text-white transition-colors inline-flex items-center justify-center gap-1.5"
                     >
                       <Eye className="w-3.5 h-3.5" /> Preview
                     </Link>
                     <Link
                       to={`/templates/${tpl.slug}`}
-                      className="flex-1 py-2.5 min-h-[40px] rounded-lg bg-[#6842D9] text-white text-xs font-semibold text-center hover:bg-[#39216F] transition-colors inline-flex items-center justify-center"
+                      className="flex-1 py-2.5 min-h-[44px] rounded-lg bg-[#6842D9] text-white text-xs font-semibold text-center hover:bg-[#39216F] transition-colors inline-flex items-center justify-center"
                     >
                       Inspect
                     </Link>
@@ -359,7 +359,7 @@ export const TemplatesPage: React.FC = () => {
                       type="button"
                       onClick={() => toggleSaveTemplate(tpl.id)}
                       aria-label={saved ? `Unsave ${tpl.name}` : `Save ${tpl.name}`}
-                      className={`w-10 h-10 rounded-lg border flex items-center justify-center shrink-0 transition-colors ${
+                      className={`w-11 h-11 rounded-lg border flex items-center justify-center shrink-0 transition-colors ${
                         saved
                           ? 'bg-[#6842D9] text-white border-[#6842D9]'
                           : 'border-[#181522]/15 text-[#181522] hover:border-[#6842D9]'

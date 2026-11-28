@@ -284,7 +284,10 @@ export const AdminCustomOrdersPage: React.FC = () => {
                 type="button"
                 onClick={() => {
                   const val = (replies[req.id] || '').trim();
-                  if (!val) return;
+                  if (!val) {
+                    pushToast('error', 'Enter a response message first');
+                    return;
+                  }
                   updateCustomRequest(req.id, {}, val, 'team');
                   setReplies((prev) => ({ ...prev, [req.id]: '' }));
                   pushToast('success', 'Reply sent to customer');
@@ -352,7 +355,10 @@ export const AdminEnquiriesPage: React.FC = () => {
                 type="button"
                 onClick={() => {
                   const val = (replies[tkt.id] || '').trim();
-                  if (!val) return;
+                  if (!val) {
+                    pushToast('error', 'Enter a reply message first');
+                    return;
+                  }
                   updateSupportTicket(tkt.id, {}, val, 'team');
                   setReplies((prev) => ({ ...prev, [tkt.id]: '' }));
                   pushToast('success', 'Support reply recorded');
@@ -584,6 +590,15 @@ export const AdminContentPage: React.FC = () => {
               onChange={(e) => setBlogModal({ ...blogModal, excerpt: e.target.value })}
               className="w-full px-3 py-2 text-sm rounded-lg border border-[#181522]/15 bg-white"
             />
+            <CustomSelect
+              label="Publication Status"
+              value={blogModal.status}
+              onChange={(v) => setBlogModal({ ...blogModal, status: v as 'published' | 'draft' })}
+              options={[
+                { value: 'published', label: 'Published' },
+                { value: 'draft', label: 'Draft' },
+              ]}
+            />
             <textarea
               rows={4}
               placeholder="Body paragraph"
@@ -606,6 +621,7 @@ export const AdminContentPage: React.FC = () => {
               adminUpsertHelpArticle({
                 ...helpModal,
                 slug: slugifyText(helpModal.title) || helpModal.slug,
+                updatedAt: new Date().toISOString().slice(0, 10),
               });
               setHelpModal(null);
               pushToast('success', 'Help article saved');
@@ -620,11 +636,36 @@ export const AdminContentPage: React.FC = () => {
               onChange={(e) => setHelpModal({ ...helpModal, title: e.target.value })}
               className="w-full px-3 py-2 text-sm rounded-lg border border-[#181522]/15 bg-white"
             />
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input
+                type="text"
+                placeholder="Category"
+                value={helpModal.category}
+                onChange={(e) => setHelpModal({ ...helpModal, category: e.target.value })}
+                className="w-full px-3 py-2 text-sm rounded-lg border border-[#181522]/15 bg-white"
+              />
+              <CustomSelect
+                label="Status"
+                value={helpModal.status}
+                onChange={(v) => setHelpModal({ ...helpModal, status: v as 'published' | 'draft' })}
+                options={[
+                  { value: 'published', label: 'Published' },
+                  { value: 'draft', label: 'Draft' },
+                ]}
+              />
+            </div>
             <textarea
               rows={3}
               placeholder="Summary"
               value={helpModal.summary}
               onChange={(e) => setHelpModal({ ...helpModal, summary: e.target.value })}
+              className="w-full px-3 py-2 text-sm rounded-lg border border-[#181522]/15 bg-white"
+            />
+            <textarea
+              rows={3}
+              placeholder="Steps (one per line)"
+              value={helpModal.steps.join('\n')}
+              onChange={(e) => setHelpModal({ ...helpModal, steps: e.target.value.split('\n').filter((s) => s.trim().length > 0) })}
               className="w-full px-3 py-2 text-sm rounded-lg border border-[#181522]/15 bg-white"
             />
             <button type="submit" className="w-full py-2.5 rounded-lg bg-[#6842D9] text-white text-sm font-semibold">
@@ -800,6 +841,37 @@ export const AdminSettingsPage: React.FC = () => {
               value={form.freeProjectLimit}
               onChange={(e) => setForm({ ...form, freeProjectLimit: Number(e.target.value) })}
               className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label className="block text-xs font-medium mb-1">Bank Transfer Demonstration Label</label>
+          <input
+            type="text"
+            value={form.bankDetailsDemoLabel}
+            onChange={(e) => setForm({ ...form, bankDetailsDemoLabel: e.target.value })}
+            className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+          />
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label className="block text-xs font-medium mb-1">Demo Bank Account Name</label>
+            <input
+              type="text"
+              value={form.bankAccountDemoName}
+              onChange={(e) => setForm({ ...form, bankAccountDemoName: e.target.value })}
+              className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+            />
+          </div>
+          <div>
+            <label className="block text-xs font-medium mb-1">Demo Account Number</label>
+            <input
+              type="text"
+              value={form.bankAccountDemoNumber}
+              onChange={(e) => setForm({ ...form, bankAccountDemoNumber: e.target.value })}
+              className="w-full px-3.5 py-2 text-sm font-mono rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
             />
           </div>
         </div>

@@ -95,13 +95,13 @@ export const LiveDemoStudio: React.FC = () => {
             </h2>
           </div>
           <p className="text-sm text-[#433F50] max-w-md leading-relaxed">
-            No layout grids or CSS tweaks. Edit the four structured fields on the left and watch a live microsite recompose immediately on the right.
+            Type your title, pick a date, switch aesthetics, and test wide versus mobile composition in real time.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
           {/* Left: Structured Content Form */}
-          <div className="lg:col-span-5 bg-white border border-[#181522]/14 rounded-xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
+          <div className="lg:col-span-5 bg-white border border-[#181522]/14 rounded-xl p-5 sm:p-7 flex flex-col justify-between space-y-5 min-w-0">
             <div className="space-y-5">
               <div>
                 <div className="text-xs font-semibold text-[#181522] mb-2">1. Switch Microsite Style</div>
@@ -111,7 +111,7 @@ export const LiveDemoStudio: React.FC = () => {
                       key={k}
                       type="button"
                       onClick={() => switchStyle(k)}
-                      className={`py-2.5 px-2.5 min-h-[38px] rounded-lg text-xs font-semibold border transition-colors ${
+                      className={`py-2.5 px-2.5 min-h-[44px] rounded-lg text-xs font-semibold border transition-colors ${
                         style === k
                           ? 'bg-[#6842D9] text-white border-[#6842D9]'
                           : 'bg-[#F3F1EE] text-[#181522] border-transparent hover:border-[#181522]/25'
@@ -132,7 +132,7 @@ export const LiveDemoStudio: React.FC = () => {
                   type="text"
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/18 text-sm bg-[#FCFBF7]"
+                  className="w-full min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/18 text-base sm:text-sm bg-[#FCFBF7]"
                 />
               </div>
 
@@ -145,7 +145,7 @@ export const LiveDemoStudio: React.FC = () => {
                   type="date"
                   value={date}
                   onChange={(e) => setDate(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/18 text-sm bg-[#FCFBF7]"
+                  className="w-full min-w-0 max-w-full box-border min-h-[44px] px-3.5 py-2.5 rounded-lg border border-[#181522]/18 text-base sm:text-sm bg-[#FCFBF7]"
                 />
               </div>
 
@@ -158,7 +158,7 @@ export const LiveDemoStudio: React.FC = () => {
                   rows={3}
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-[#181522]/18 text-sm bg-[#FCFBF7]"
+                  className="w-full min-w-0 px-3.5 py-2.5 rounded-lg border border-[#181522]/18 text-base sm:text-sm bg-[#FCFBF7]"
                 />
               </div>
 
@@ -173,7 +173,7 @@ export const LiveDemoStudio: React.FC = () => {
                         onClick={() => setPaletteId(pal.id)}
                         title={pal.name}
                         aria-label={`Select ${pal.name} palette`}
-                        className={`w-10 h-10 rounded-lg border flex items-center justify-center transition-transform ${
+                        className={`w-11 h-11 rounded-lg border flex items-center justify-center transition-transform ${
                           paletteId === pal.id ? 'ring-2 ring-[#6842D9] scale-105' : 'border-[#181522]/20'
                         }`}
                         style={{ backgroundColor: pal.bg, color: pal.accent }}
@@ -193,7 +193,8 @@ export const LiveDemoStudio: React.FC = () => {
                         type="button"
                         onClick={() => setImageUrl(img.url)}
                         title={img.label}
-                        className={`w-10 h-10 rounded-lg overflow-hidden border transition-all ${
+                        aria-label={`Select ${img.label} visual`}
+                        className={`w-11 h-11 rounded-lg overflow-hidden border transition-all ${
                           imageUrl === img.url ? 'ring-2 ring-[#6842D9]' : 'opacity-75 hover:opacity-100 border-[#181522]/15'
                         }`}
                       >

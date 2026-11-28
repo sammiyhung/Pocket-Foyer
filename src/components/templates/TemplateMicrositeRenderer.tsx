@@ -423,7 +423,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                       value={productAngle}
                       aria-label="Rotate product angle"
                       onChange={(e) => setProductAngle(Number(e.target.value))}
-                      className="flex-1 min-w-[90px] max-w-[140px] accent-[#DDF44A]"
+                      className="flex-1 min-w-[90px] max-w-[160px] h-8 accent-[#DDF44A] cursor-pointer"
                     />
                   </div>
                 )}
@@ -483,12 +483,12 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
 
       {/* SCRATCH REVEAL SURPRISE (For birthday_soiree / personal_tribute) */}
       {(template.renderMode === 'birthday_soiree' || template.renderMode === 'personal_tribute') && (
-        <section className="px-6 sm:px-10 py-10 border-b border-current/10">
+        <section className="px-4 sm:px-8 md:px-10 py-10 border-b border-current/10">
           <div className="max-w-2xl mx-auto text-center">
             <div className="text-xs uppercase tracking-widest opacity-65 mb-2">Interactive Keepsake</div>
             <h3 className="font-display text-xl font-semibold mb-4">Scratch or tap to reveal the host note</h3>
             <div
-              className="relative rounded-2xl p-6 border overflow-hidden select-none"
+              className="relative rounded-2xl p-6 min-h-[120px] flex items-center justify-center border overflow-hidden select-none"
               style={{ backgroundColor: theme.surface, borderColor: 'rgba(24,21,34,0.15)' }}
             >
               <p className="font-display text-lg font-medium">
@@ -516,17 +516,17 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
 
       {/* DIGITAL ZINE LOOKBOOK PAGINATOR (For fashion_lookbook) */}
       {template.renderMode === 'fashion_lookbook' && listItems.length > 0 && (
-        <section className="px-6 sm:px-10 py-10 border-b border-current/10">
+        <section className="px-4 sm:px-8 md:px-10 py-10 border-b border-current/10">
           <div className="max-w-3xl mx-auto">
-            <div className="flex items-center justify-between mb-4">
+            <div className="flex items-center justify-between gap-3 mb-4">
               <h3 className="font-display text-xl font-semibold">Digital Lookbook Spread</h3>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 shrink-0">
                 <button
                   type="button"
                   onClick={() => setZinePage((p) => Math.max(0, p - 1))}
                   disabled={zinePage === 0}
                   aria-label="Previous spread"
-                  className="w-9 h-9 rounded-lg border border-current/20 flex items-center justify-center disabled:opacity-35"
+                  className="w-11 h-11 rounded-lg border border-current/20 flex items-center justify-center disabled:opacity-35"
                 >
                   <ChevronLeft className="w-4 h-4" />
                 </button>
@@ -538,7 +538,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                   onClick={() => setZinePage((p) => Math.min(listItems.length - 1, p + 1))}
                   disabled={zinePage >= listItems.length - 1}
                   aria-label="Next spread"
-                  className="w-9 h-9 rounded-lg border border-current/20 flex items-center justify-center disabled:opacity-35"
+                  className="w-11 h-11 rounded-lg border border-current/20 flex items-center justify-center disabled:opacity-35"
                 >
                   <ChevronRight className="w-4 h-4" />
                 </button>
@@ -549,7 +549,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
               style={{ backgroundColor: theme.surface, borderColor: 'rgba(24,21,34,0.12)' }}
             >
               <div className="text-xs uppercase tracking-widest opacity-60">Spread 0{zinePage + 1}</div>
-              <p className="font-display text-2xl font-semibold mt-2">{listItems[zinePage]}</p>
+              <p className="font-display text-xl sm:text-2xl font-semibold mt-2">{listItems[zinePage]}</p>
             </div>
           </div>
         </section>
@@ -722,7 +722,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                         value={guestName}
                         onChange={(e) => setGuestName(e.target.value)}
                         placeholder="Your full name"
-                        className="w-full px-3.5 py-2.5 rounded-lg bg-white text-[#181522] border border-[#181522]/15 text-sm"
+                        className="w-full min-w-0 px-3.5 py-2.5 min-h-[44px] rounded-lg bg-white text-[#181522] border border-[#181522]/15 text-base sm:text-sm"
                       />
                     </div>
                     <div>
@@ -732,7 +732,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                         value={guestEmail}
                         onChange={(e) => setGuestEmail(e.target.value)}
                         placeholder="you@example.com"
-                        className="w-full px-3.5 py-2.5 rounded-lg bg-white text-[#181522] border border-[#181522]/15 text-sm"
+                        className="w-full min-w-0 px-3.5 py-2.5 min-h-[44px] rounded-lg bg-white text-[#181522] border border-[#181522]/15 text-base sm:text-sm"
                       />
                     </div>
                   </div>
@@ -744,7 +744,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                       value={guestPhone}
                       onChange={(e) => setGuestPhone(e.target.value)}
                       placeholder="+234 800 000 0000"
-                      className="w-full px-3.5 py-2.5 rounded-lg bg-white text-[#181522] border border-[#181522]/15 text-sm"
+                      className="w-full min-w-0 px-3.5 py-2.5 min-h-[44px] rounded-lg bg-white text-[#181522] border border-[#181522]/15 text-base sm:text-sm"
                     />
                   </div>
 
@@ -763,7 +763,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                             key={opt.v}
                             type="button"
                             onClick={() => setRsvpChoice(opt.v)}
-                            className={`py-2.5 min-h-[40px] px-1.5 sm:px-3 rounded-lg text-[11px] sm:text-xs font-semibold border transition-colors truncate ${
+                            className={`py-2.5 min-h-[44px] px-1.5 sm:px-3 rounded-lg text-[11px] sm:text-xs font-semibold border transition-colors truncate ${
                               rsvpChoice === opt.v
                                 ? 'bg-[#181522] text-[#FCFBF7] border-[#181522]'
                                 : 'bg-white text-[#181522] border-[#181522]/15'
@@ -790,7 +790,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                               onClick={() =>
                                 setCustomAnswers((prev) => ({ ...prev, [q.label]: opt }))
                               }
-                              className={`px-3 py-1.5 rounded-lg text-xs border transition-colors ${
+                              className={`px-3 py-2 min-h-[40px] rounded-lg text-xs border transition-colors ${
                                 customAnswers[q.label] === opt
                                   ? 'bg-[#6842D9] text-white border-[#6842D9]'
                                   : 'bg-white text-[#181522] border-[#181522]/15'
@@ -817,7 +817,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                                     : [...selectedList, opt];
                                   setCustomAnswers((prev) => ({ ...prev, [q.label]: next.join(', ') }));
                                 }}
-                                className={`px-3 py-1.5 rounded-lg text-xs border transition-colors ${
+                                className={`px-3 py-2 min-h-[40px] rounded-lg text-xs border transition-colors ${
                                   isSelected
                                     ? 'bg-[#6842D9] text-white border-[#6842D9]'
                                     : 'bg-white text-[#181522] border-[#181522]/15'
@@ -835,7 +835,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
                           onChange={(e) =>
                             setCustomAnswers((prev) => ({ ...prev, [q.label]: e.target.value }))
                           }
-                          className="w-full px-3.5 py-2.5 rounded-lg bg-white text-[#181522] border border-[#181522]/15 text-sm"
+                          className="w-full min-w-0 px-3.5 py-2.5 min-h-[44px] rounded-lg bg-white text-[#181522] border border-[#181522]/15 text-base sm:text-sm"
                         />
                       )}
                     </div>
@@ -845,7 +845,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
 
                   <button
                     type="submit"
-                    className="w-full py-3 rounded-xl text-sm font-semibold transition-opacity hover:opacity-92"
+                    className="w-full py-3 min-h-[44px] rounded-xl text-sm font-semibold transition-opacity hover:opacity-92"
                     style={{
                       backgroundColor: theme.accent,
                       color: theme.accent === '#DDF44A' ? '#181522' : '#FCFBF7',
@@ -860,7 +860,7 @@ export const TemplateMicrositeRenderer: React.FC<MicrositeRendererProps> = ({
         )}
 
       {/* CLOSING FOYER FOOTER */}
-      <footer className="px-6 py-8 text-center text-xs opacity-65 border-t border-current/10">
+      <footer className="px-4 sm:px-8 md:px-10 py-8 text-center text-xs opacity-65 border-t border-current/10">
         {closingMessage && <p className="font-display text-sm mb-2 opacity-90">{closingMessage}</p>}
         <p>Crafted with Pocket Foyer · Demonstration Microsite</p>
       </footer>

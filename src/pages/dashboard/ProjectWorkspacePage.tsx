@@ -926,7 +926,7 @@ export const ProjectWorkspacePage: React.FC = () => {
             />
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
+              <div className="min-w-0">
                 <label className="block text-xs font-medium text-[#181522] mb-1.5">
                   Capacity Limit (optional)
                 </label>
@@ -936,10 +936,10 @@ export const ProjectWorkspacePage: React.FC = () => {
                   value={regCapacity}
                   onChange={(e) => setRegCapacity(e.target.value)}
                   placeholder="Leave blank for unlimited"
-                  className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+                  className="w-full min-w-0 max-w-full box-border min-h-[44px] px-3.5 py-2 text-base sm:text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
                 />
               </div>
-              <div>
+              <div className="min-w-0">
                 <label className="block text-xs font-medium text-[#181522] mb-1.5">
                   Response Deadline (optional)
                 </label>
@@ -947,13 +947,13 @@ export const ProjectWorkspacePage: React.FC = () => {
                   type="date"
                   value={regDeadline}
                   onChange={(e) => setRegDeadline(e.target.value)}
-                  className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+                  className="w-full min-w-0 max-w-full box-border min-h-[44px] px-3.5 py-2 text-base sm:text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
                 />
               </div>
             </div>
 
             <label className="flex items-center justify-between p-3 rounded-lg bg-[#FCFBF7] border border-[#181522]/10 cursor-pointer">
-              <span className="text-sm font-medium text-[#181522]">Require & issue QR check-in pass</span>
+              <span className="text-sm font-medium text-[#181522]">Require &amp; issue QR check-in pass</span>
               <input
                 type="checkbox"
                 checked={regRequireQr}
@@ -970,14 +970,14 @@ export const ProjectWorkspacePage: React.FC = () => {
                 rows={3}
                 value={regConfirmMsg}
                 onChange={(e) => setRegConfirmMsg(e.target.value)}
-                className="w-full px-3.5 py-2 text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
+                className="w-full min-w-0 px-3.5 py-2 text-base sm:text-sm rounded-lg border border-[#181522]/15 bg-[#FCFBF7]"
               />
             </div>
 
             <button
               type="button"
               onClick={handleSaveFormConfig}
-              className="px-5 py-2.5 rounded-lg bg-[#6842D9] text-white text-sm font-semibold hover:bg-[#39216F]"
+              className="min-h-[44px] px-5 py-2.5 rounded-lg bg-[#6842D9] text-white text-sm font-semibold hover:bg-[#39216F]"
             >
               Save Form Configuration
             </button>
